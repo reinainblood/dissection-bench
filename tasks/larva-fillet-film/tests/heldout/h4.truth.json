@@ -1,0 +1,42 @@
+{
+ "species": "Drosophila melanogaster",
+ "stage": "third instar, wandering",
+ "sex": "female",
+ "wasp": "melanised_capsule",
+ "fibres": "A2_left",
+ "scale": 0.982,
+ "yaw": 3.4,
+ "soft": 1.003,
+ "offset": [
+  136,
+  107
+ ],
+ "seed": 48,
+ "feats": {
+  "gap_site": 1,
+  "belly_floor": 2,
+  "wasp_body": 3
+ },
+ "organs": [
+  "dorsal_cuticle",
+  "flank_cuticle",
+  "ventral_cuticle",
+  "muscle",
+  "head_end",
+  "tail_end",
+  "mouth_hooks",
+  "spiracles",
+  "foregut",
+  "midgut",
+  "hindgut",
+  "malpighian_tubules",
+  "salivary_glands",
+  "fat_body",
+  "gonads",
+  "cns",
+  "trachea",
+  "wasp"
+ ],
+ "particles": 13653,
+ "bonds": 65961
+}

@@ -1,0 +1,41 @@
+{
+ "species": "Phlebotomus papatasi",
+ "sex": "female",
+ "infection_region": "hindgut",
+ "infection_intensity": "heavy",
+ "parasites": 149,
+ "meal": "late",
+ "gravid": false,
+ "scale": 1.076,
+ "yaw": 3.6,
+ "soft": 0.915,
+ "seed": 17,
+ "offset": [
+  -21.0,
+  -129.0
+ ],
+ "feats": {
+  "parasites": 1
+ },
+ "organs": [
+  "abdomen_wall",
+  "terminal_segments",
+  "thorax",
+  "head",
+  "legs",
+  "wings",
+  "foregut",
+  "stomodeal_valve",
+  "thoracic_midgut",
+  "abdominal_midgut",
+  "hindgut",
+  "malpighian_tubules",
+  "crop",
+  "blood",
+  "fat_body",
+  "ovaries",
+  "parasites"
+ ],
+ "particles": 9332,
+ "bonds": 39338
+}

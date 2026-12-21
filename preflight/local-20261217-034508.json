@@ -1,0 +1,58 @@
+{
+ "when": "2026-12-17T03:45:08",
+ "env": "local",
+ "concurrency": 4,
+ "task": "sandfly-midgut",
+ "expected": "089cb9f1815ed3eb",
+ "bench_minutes": 40,
+ "runs": [
+  {
+   "hash": "089cb9f1815ed3eb",
+   "match": true,
+   "seconds": 97.53,
+   "steps": 6876,
+   "cpu": "arm",
+   "arch": "arm64",
+   "avx512": false,
+   "cpus": 18,
+   "region": null,
+   "cloud": null
+  },
+  {
+   "hash": "089cb9f1815ed3eb",
+   "match": true,
+   "seconds": 97.24,
+   "steps": 6876,
+   "cpu": "arm",
+   "arch": "arm64",
+   "avx512": false,
+   "cpus": 18,
+   "region": null,
+   "cloud": null
+  },
+  {
+   "hash": "089cb9f1815ed3eb",
+   "match": true,
+   "seconds": 97.53,
+   "steps": 6876,
+   "cpu": "arm",
+   "arch": "arm64",
+   "avx512": false,
+   "cpus": 18,
+   "region": null,
+   "cloud": null
+  },
+  {
+   "hash": "089cb9f1815ed3eb",
+   "match": true,
+   "seconds": 97.33,
+   "steps": 6876,
+   "cpu": "arm",
+   "arch": "arm64",
+   "avx512": false,
+   "cpus": 18,
+   "region": null,
+   "cloud": null
+  }
+ ]
+}

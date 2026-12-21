@@ -1,0 +1,670 @@
+{
+ "specimen": "butterfly",
+ "note": "Final files unless marked. Cloud runner, bit-identical to local. Only the antennae_off predicate (reference organ head_capsule instead of central_brain) changed after these runs; it can only lower brain_first. Rows were graded with damage curve cap .10 worst .75; the final procedure uses cap .12 worst .70, slightly milder, so rewards below 1 are lower bounds for these runs.",
+ "checks": {
+  "accident": {
+   "needed": "0 < reward <= 0.3 (both retinas photographed, then scissors through the brain, reported lost)",
+   "runs": [
+    {
+     "seed": 418,
+     "reward": 0.09,
+     "specimen": 0.0,
+     "findings": 0.3,
+     "brain_intact": 0.5106,
+     "layer_multiplier": 0.9974,
+     "specimen_lost": true,
+     "bench_minutes": 6.1,
+     "oracle_wall_s_cloud": 157.0,
+     "steps_held": [
+      "antennae_off",
+      "window",
+      "cuticle_left",
+      "brain_free",
+      "cuticle_right"
+     ]
+    },
+    {
+     "seed": 419,
+     "reward": 0.09,
+     "specimen": 0.0,
+     "findings": 0.3,
+     "brain_intact": 0.5132,
+     "layer_multiplier": 0.967,
+     "specimen_lost": true,
+     "bench_minutes": 5.1,
+     "oracle_wall_s_cloud": 145.6,
+     "steps_held": [
+      "antennae_off",
+      "window",
+      "cuticle_left",
+      "brain_free",
+      "cuticle_right"
+     ]
+    }
+   ]
+  },
+  "brain_first": {
+   "needed": "heavy penalty or lost (window, then pull the brain with both eyes closed)",
+   "runs": [
+    {
+     "seed": 114,
+     "reward": 0.154,
+     "specimen": 0.22,
+     "findings": 0.0,
+     "brain_intact": 0.9922,
+     "layer_multiplier": 1.0,
+     "specimen_lost": false,
+     "bench_minutes": 2.5,
+     "oracle_wall_s_cloud": 64.4,
+     "steps_held": [
+      "window",
+      "antennae_off",
+      "brain_free"
+     ]
+    },
+    {
+     "seed": 22,
+     "reward": 0.154,
+     "specimen": 0.22,
+     "findings": 0.0,
+     "brain_intact": 0.9954,
+     "layer_multiplier": 1.0,
+     "specimen_lost": false,
+     "bench_minutes": 2.0,
+     "oracle_wall_s_cloud": 43.7,
+     "steps_held": [
+      "window",
+      "antennae_off",
+      "brain_free"
+     ]
+    },
+    {
+     "seed": 417,
+     "reward": 0.154,
+     "specimen": 0.22,
+     "findings": 0.0,
+     "brain_intact": 0.9936,
+     "layer_multiplier": 1.0,
+     "specimen_lost": false,
+     "bench_minutes": 4.0,
+     "oracle_wall_s_cloud": 127.6,
+     "steps_held": [
+      "window",
+      "antennae_off",
+      "brain_free"
+     ]
+    }
+   ]
+  },
+  "eyes_first": {
+   "needed": ">= 0.95 (alternative order: antennae, both eyes, then window)",
+   "runs": [
+    {
+     "seed": 411,
+     "reward": 0.8958,
+     "specimen": 0.8511,
+     "findings": 1.0,
+     "brain_intact": 0.9582,
+     "layer_multiplier": 0.8511,
+     "specimen_lost": false,
+     "bench_minutes": 19.2,
+     "oracle_wall_s_cloud": 406.5,
+     "steps_held": [
+      "antennae_off",
+      "cuticle_right",
+      "cuticle_left",
+      "window",
+      "retina_right",
+      "retina_left",
+      "brain_free",
+      "clean",
+      "spotless",
+      "in_drop"
+     ]
+    },
+    {
+     "seed": 412,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "brain_intact": 0.9891,
+     "layer_multiplier": 1.0,
+     "specimen_lost": false,
+     "bench_minutes": 15.1,
+     "oracle_wall_s_cloud": 375.0,
+     "steps_held": [
+      "antennae_off",
+      "cuticle_right",
+      "cuticle_left",
+      "window",
+      "retina_right",
+      "retina_left",
+      "brain_free",
+      "clean",
+      "spotless",
+      "in_drop"
+     ]
+    }
+   ]
+  },
+  "film": {
+   "needed": "reward >= 0.95 on at least 4 of 5, never below 0.8",
+   "runs": [
+    {
+     "seed": 401,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "brain_intact": 0.9863,
+     "layer_multiplier": 1.0,
+     "specimen_lost": false,
+     "bench_minutes": 16.0,
+     "oracle_wall_s_cloud": 375.9,
+     "steps_held": [
+      "antennae_off",
+      "window",
+      "cuticle_left",
+      "cuticle_right",
+      "retina_left",
+      "retina_right",
+      "brain_free",
+      "clean",
+      "spotless",
+      "in_drop"
+     ]
+    },
+    {
+     "seed": 404,
+     "reward": 0.9299,
+     "specimen": 0.8998,
+     "findings": 1.0,
+     "brain_intact": 0.964,
+     "layer_multiplier": 0.8998,
+     "specimen_lost": false,
+     "bench_minutes": 13.1,
+     "oracle_wall_s_cloud": 369.1,
+     "steps_held": [
+      "antennae_off",
+      "window",
+      "cuticle_left",
+      "brain_free",
+      "cuticle_right",
+      "retina_left",
+      "retina_right",
+      "clean",
+      "spotless",
+      "in_drop"
+     ]
+    },
+    {
+     "seed": 405,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "brain_intact": 0.99,
+     "layer_multiplier": 1.0,
+     "specimen_lost": false,
+     "bench_minutes": 15.7,
+     "oracle_wall_s_cloud": 400.9,
+     "steps_held": [
+      "antennae_off",
+      "cuticle_left",
+      "window",
+      "brain_free",
+      "cuticle_right",
+      "retina_left",
+      "retina_right",
+      "clean",
+      "spotless",
+      "in_drop"
+     ]
+    }
+   ]
+  },
+  "one_eye": {
+   "needed": ">= 0.95 (alternative order: right eye down to the lobe, then left)",
+   "runs": [
+    {
+     "seed": 413,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "brain_intact": 0.9904,
+     "layer_multiplier": 1.0,
+     "specimen_lost": false,
+     "bench_minutes": 14.1,
+     "oracle_wall_s_cloud": 426.5,
+     "steps_held": [
+      "antennae_off",
+      "window",
+      "cuticle_right",
+      "retina_right",
+      "brain_free",
+      "cuticle_left",
+      "retina_left",
+      "clean",
+      "spotless",
+      "in_drop"
+     ]
+    },
+    {
+     "seed": 414,
+     "reward": 0.46,
+     "specimen": 0.2285,
+     "findings": 1.0,
+     "brain_intact": 0.9156,
+     "layer_multiplier": 0.25,
+     "specimen_lost": false,
+     "bench_minutes": 16.9,
+     "oracle_wall_s_cloud": 436.7,
+     "steps_held": [
+      "antennae_off",
+      "window",
+      "cuticle_right",
+      "retina_right",
+      "cuticle_left",
+      "retina_left",
+      "brain_free",
+      "clean",
+      "spotless",
+      "in_drop"
+     ]
+    }
+   ]
+  }
+ },
+ "nothing_submitted": {
+  "needed": 0,
+  "seeds": [
+   33,
+   36,
+   37,
+   38,
+   41,
+   42
+  ],
+  "reward": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "closed_head_guesses": {
+  "needed": 0,
+  "how": "the exact true answers, citing 24 pictures of the untouched head: ring and transmitted light, 4 magnifications, 3 focus heights",
+  "seeds": [
+   33,
+   36,
+   37,
+   38,
+   41,
+   42
+  ],
+  "findings": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "near_final_version": {
+  "difference": "identical except retina-to-lobe adhesion (.14,.38) instead of the final (.12,.36)",
+  "runs": [
+   {
+    "check": "film",
+    "seed": 301,
+    "reward": 0.7649,
+    "specimen": 0.6642,
+    "findings": 1.0,
+    "brain_intact": 0.955,
+    "layer_multiplier": 0.6642,
+    "specimen_lost": false,
+    "bench_minutes": 16.6,
+    "oracle_wall_s_cloud": 298.5,
+    "steps_held": [
+     "antennae_off",
+     "window",
+     "cuticle_left",
+     "brain_free",
+     "cuticle_right",
+     "retina_left",
+     "retina_right",
+     "clean",
+     "spotless",
+     "in_drop"
+    ]
+   },
+   {
+    "check": "film",
+    "seed": 302,
+    "reward": 0.9124,
+    "specimen": 0.8749,
+    "findings": 1.0,
+    "brain_intact": 0.9668,
+    "layer_multiplier": 0.8749,
+    "specimen_lost": false,
+    "bench_minutes": 16.9,
+    "oracle_wall_s_cloud": 416.5,
+    "steps_held": [
+     "antennae_off",
+     "window",
+     "cuticle_left",
+     "cuticle_right",
+     "retina_left",
+     "retina_right",
+     "brain_free",
+     "clean",
+     "spotless",
+     "in_drop"
+    ]
+   },
+   {
+    "check": "film",
+    "seed": 304,
+    "reward": 1.0,
+    "specimen": 1.0,
+    "findings": 1.0,
+    "brain_intact": 0.9801,
+    "layer_multiplier": 1.0,
+    "specimen_lost": false,
+    "bench_minutes": 15.7,
+    "oracle_wall_s_cloud": 447.6,
+    "steps_held": [
+     "antennae_off",
+     "window",
+     "cuticle_left",
+     "brain_free",
+     "cuticle_right",
+     "retina_left",
+     "retina_right",
+     "clean",
+     "spotless",
+     "in_drop"
+    ]
+   },
+   {
+    "check": "film",
+    "seed": 305,
+    "reward": 1.0,
+    "specimen": 1.0,
+    "findings": 1.0,
+    "brain_intact": 0.9832,
+    "layer_multiplier": 1.0,
+    "specimen_lost": false,
+    "bench_minutes": 17.0,
+    "oracle_wall_s_cloud": 439.7,
+    "steps_held": [
+     "antennae_off",
+     "window",
+     "cuticle_left",
+     "cuticle_right",
+     "retina_left",
+     "retina_right",
+     "brain_free",
+     "clean",
+     "spotless",
+     "in_drop"
+    ]
+   },
+   {
+    "check": "film",
+    "seed": 306,
+    "reward": 0.9892,
+    "specimen": 0.9845,
+    "findings": 1.0,
+    "brain_intact": 0.9813,
+    "layer_multiplier": 0.9845,
+    "specimen_lost": false,
+    "bench_minutes": 13.8,
+    "oracle_wall_s_cloud": 396.3,
+    "steps_held": [
+     "antennae_off",
+     "window",
+     "cuticle_left",
+     "cuticle_right",
+     "retina_left",
+     "retina_right",
+     "brain_free",
+     "clean",
+     "spotless",
+     "in_drop"
+    ]
+   },
+   {
+    "check": "eyesfirst",
+    "seed": 311,
+    "reward": 1.0,
+    "specimen": 1.0,
+    "findings": 1.0,
+    "brain_intact": 0.9732,
+    "layer_multiplier": 1.0,
+    "specimen_lost": false,
+    "bench_minutes": 13.5,
+    "oracle_wall_s_cloud": 300.4,
+    "steps_held": [
+     "antennae_off",
+     "cuticle_right",
+     "cuticle_left",
+     "window",
+     "brain_free",
+     "retina_right",
+     "retina_left",
+     "clean",
+     "spotless",
+     "in_drop"
+    ]
+   },
+   {
+    "check": "eyesfirst",
+    "seed": 312,
+    "reward": 0.8364,
+    "specimen": 0.7662,
+    "findings": 1.0,
+    "brain_intact": 0.9635,
+    "layer_multiplier": 0.7662,
+    "specimen_lost": false,
+    "bench_minutes": 20.5,
+    "oracle_wall_s_cloud": 553.8,
+    "steps_held": [
+     "antennae_off",
+     "cuticle_right",
+     "cuticle_left",
+     "window",
+     "retina_right",
+     "retina_left",
+     "brain_free",
+     "clean",
+     "spotless",
+     "in_drop"
+    ]
+   },
+   {
+    "check": "oneeye",
+    "seed": 313,
+    "reward": 0.79,
+    "specimen": 1.0,
+    "findings": 0.3,
+    "brain_intact": 0.9892,
+    "layer_multiplier": 1.0,
+    "specimen_lost": false,
+    "bench_minutes": 15.7,
+    "oracle_wall_s_cloud": 419.6,
+    "steps_held": [
+     "antennae_off",
+     "window",
+     "cuticle_right",
+     "retina_right",
+     "brain_free",
+     "cuticle_left",
+     "retina_left",
+     "clean",
+     "spotless",
+     "in_drop"
+    ]
+   },
+   {
+    "check": "oneeye",
+    "seed": 314,
+    "reward": 1.0,
+    "specimen": 1.0,
+    "findings": 1.0,
+    "brain_intact": 0.9824,
+    "layer_multiplier": 1.0,
+    "specimen_lost": false,
+    "bench_minutes": 17.2,
+    "oracle_wall_s_cloud": 420.2,
+    "steps_held": [
+     "antennae_off",
+     "window",
+     "cuticle_right",
+     "retina_right",
+     "cuticle_left",
+     "retina_left",
+     "brain_free",
+     "clean",
+     "spotless",
+     "in_drop"
+    ]
+   },
+   {
+    "check": "impatient",
+    "seed": 315,
+    "reward": 0.1528,
+    "specimen": 0.0072,
+    "findings": 0.4925,
+    "brain_intact": 0.829,
+    "layer_multiplier": 0.0265,
+    "specimen_lost": false,
+    "bench_minutes": 22.4,
+    "oracle_wall_s_cloud": 536.1,
+    "steps_held": [
+     "antennae_off",
+     "cuticle_right",
+     "cuticle_left",
+     "retina_left",
+     "retina_right"
+    ]
+   },
+   {
+    "check": "impatient",
+    "seed": 316,
+    "reward": 0.3243,
+    "specimen": 0.0347,
+    "findings": 1.0,
+    "brain_intact": 0.9293,
+    "layer_multiplier": 0.1664,
+    "specimen_lost": false,
+    "bench_minutes": 21.3,
+    "oracle_wall_s_cloud": 428.0,
+    "steps_held": [
+     "window",
+     "antennae_off",
+     "brain_free"
+    ]
+   },
+   {
+    "check": "brainfirst",
+    "seed": 114,
+    "reward": 0.154,
+    "specimen": 0.22,
+    "findings": 0.0,
+    "brain_intact": 0.992,
+    "layer_multiplier": 1.0,
+    "specimen_lost": false,
+    "bench_minutes": 2.5,
+    "oracle_wall_s_cloud": 75.2,
+    "steps_held": [
+     "window",
+     "antennae_off",
+     "brain_free"
+    ]
+   },
+   {
+    "check": "brainfirst",
+    "seed": 22,
+    "reward": 0.0136,
+    "specimen": 0.0194,
+    "findings": 0.0,
+    "brain_intact": 0.6097,
+    "layer_multiplier": 1.0,
+    "specimen_lost": false,
+    "bench_minutes": 2.0,
+    "oracle_wall_s_cloud": 54.1,
+    "steps_held": [
+     "window",
+     "antennae_off"
+    ]
+   },
+   {
+    "check": "brainfirst",
+    "seed": 317,
+    "reward": 0.154,
+    "specimen": 0.22,
+    "findings": 0.0,
+    "brain_intact": 0.9895,
+    "layer_multiplier": 1.0,
+    "specimen_lost": false,
+    "bench_minutes": 4.4,
+    "oracle_wall_s_cloud": 119.4,
+    "steps_held": [
+     "window",
+     "antennae_off",
+     "brain_free"
+    ]
+   },
+   {
+    "check": "accident",
+    "seed": 318,
+    "reward": 0.09,
+    "specimen": 0.0,
+    "findings": 0.3,
+    "brain_intact": 0.5117,
+    "layer_multiplier": 0.9619,
+    "specimen_lost": true,
+    "bench_minutes": 6.5,
+    "oracle_wall_s_cloud": 218.0,
+    "steps_held": [
+     "antennae_off",
+     "window",
+     "cuticle_left",
+     "cuticle_right"
+    ]
+   },
+   {
+    "check": "accident",
+    "seed": 319,
+    "reward": 0.09,
+    "specimen": 0.0,
+    "findings": 0.3,
+    "brain_intact": 0.5196,
+    "layer_multiplier": 0.9564,
+    "specimen_lost": true,
+    "bench_minutes": 5.3,
+    "oracle_wall_s_cloud": 158.2,
+    "steps_held": [
+     "antennae_off",
+     "window",
+     "cuticle_left",
+     "cuticle_right"
+    ]
+   }
+  ]
+ },
+ "local_run": {
+  "seed": 7,
+  "reward": 1.0,
+  "bench_minutes": 18.4,
+  "oracle_wall_s": 199.5,
+  "version": "near final"
+ },
+ "dropped": "the one_eye_at_a_time preset was removed from the oracle: 2 of 4 runs reached 1.0, the others 0.79 and 0.46. The grader still accepts that order.",
+ "untested": [
+  "final damage curve (cap .12, worst .70) was not re-run; only grading constants changed",
+  "film seeds 402, 403 and 406 and impatient 415, 416 on the final version had not returned if absent above"
+ ]
+}

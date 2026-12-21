@@ -1,0 +1,507 @@
+{
+ "specimen": "Drosophila melanogaster, adult female",
+ "film": {
+  "file": "ovary.mov",
+  "by": "Thifeen Deen, Manchester Fly Facility",
+  "doi": "10.6084/m9.figshare.1333480",
+  "licence": "CC BY 4.0"
+ },
+ "mode": "specimen",
+ "findings_share": 0.3,
+ "lost_cap": 0.3,
+ "target": {
+  "organs": [
+   "ovary_a",
+   "sheath_a",
+   "ovary_b",
+   "sheath_b",
+   "oviducts"
+  ],
+  "destroyed_below": 0.18,
+  "full_at": 0.42,
+  "text": "The pair of ovaries, joined by the oviducts or parted into two. Two whole ovaries count in full either way; crushed or torn egg chambers are charged to each ovary separately under the protected layers."
+ },
+ "steps": [
+  {
+   "id": "held",
+   "title": "Fly held still: a pin through the thorax, or a second instrument that keeps it there until the tail is off",
+   "film": "0:03-0:05",
+   "weight": 0.04,
+   "when": [
+    "any",
+    [
+     "pinned",
+     "thorax",
+     ">=",
+     1
+    ],
+    [
+     "parted",
+     "terminal_segments",
+     "abdomen_wall"
+    ]
+   ]
+  },
+  {
+   "id": "opened",
+   "title": "Abdomen opened at the tail",
+   "film": "0:05-0:13",
+   "weight": 0.12,
+   "when": [
+    "any",
+    [
+     "parted",
+     "terminal_segments",
+     "abdomen_wall"
+    ],
+    [
+     "torn",
+     "abdomen_wall",
+     ">=",
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "ovaries_out",
+   "title": "Both ovaries drawn out of the abdomen",
+   "film": "0:23-0:27",
+   "weight": 0.28,
+   "after": [
+    "opened"
+   ],
+   "when": [
+    "all",
+    [
+     "separated",
+     [
+      "ovary_a",
+      "sheath_a"
+     ],
+     "abdomen_wall"
+    ],
+    [
+     "separated",
+     [
+      "ovary_b",
+      "sheath_b"
+     ],
+     "abdomen_wall"
+    ],
+    [
+     "separated",
+     [
+      "ovary_a",
+      "sheath_a"
+     ],
+     "thorax"
+    ],
+    [
+     "separated",
+     [
+      "ovary_b",
+      "sheath_b"
+     ],
+     "thorax"
+    ],
+    [
+     "covered",
+     [
+      "ovary_a",
+      "sheath_a"
+     ],
+     "abdomen_wall",
+     "<=",
+     0.3
+    ],
+    [
+     "covered",
+     [
+      "ovary_b",
+      "sheath_b"
+     ],
+     "abdomen_wall",
+     "<=",
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "in_drop",
+   "title": "Both ovaries in the clean drop, away from the body",
+   "film": "0:27-0:37",
+   "weight": 0.23,
+   "final": true,
+   "after": [
+    "ovaries_out"
+   ],
+   "when": [
+    "all",
+    [
+     "in_zone",
+     [
+      "ovary_a",
+      "sheath_a"
+     ],
+     "saline_drop",
+     ">=",
+     0.9
+    ],
+    [
+     "in_zone",
+     [
+      "ovary_b",
+      "sheath_b"
+     ],
+     "saline_drop",
+     ">=",
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "clean",
+   "title": "Nothing hanging on them any more, and no gut or cuticle in the drop (loose tubules and a few crumbs of fat body are fine)",
+   "film": "0:27-0:37",
+   "weight": 0.23,
+   "final": true,
+   "after": [
+    "in_drop"
+   ],
+   "when": [
+    "all",
+    [
+     "foreign",
+     [
+      "ovary_a",
+      "sheath_a"
+     ],
+     [
+      "ovary_b",
+      "sheath_b",
+      "oviducts",
+      "uterus",
+      "uterine_egg",
+      "spermathecae",
+      "fat_body"
+     ],
+     "<=",
+     10
+    ],
+    [
+     "foreign",
+     [
+      "ovary_b",
+      "sheath_b"
+     ],
+     [
+      "ovary_a",
+      "sheath_a",
+      "oviducts",
+      "uterus",
+      "uterine_egg",
+      "spermathecae",
+      "fat_body"
+     ],
+     "<=",
+     10
+    ],
+    [
+     "foreign",
+     [
+      "ovary_a",
+      "sheath_a"
+     ],
+     [
+      "ovary_b",
+      "sheath_b",
+      "oviducts",
+      "uterus",
+      "uterine_egg",
+      "spermathecae"
+     ],
+     "<=",
+     45
+    ],
+    [
+     "foreign",
+     [
+      "ovary_b",
+      "sheath_b"
+     ],
+     [
+      "ovary_a",
+      "sheath_a",
+      "oviducts",
+      "uterus",
+      "uterine_egg",
+      "spermathecae"
+     ],
+     "<=",
+     45
+    ],
+    [
+     "not",
+     [
+      "in_zone",
+      [
+       "midgut",
+       "hindgut"
+      ],
+      "saline_drop",
+      ">=",
+      0.15
+     ]
+    ],
+    [
+     "not",
+     [
+      "in_zone",
+      "terminal_segments",
+      "saline_drop",
+      ">=",
+      0.15
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "teased",
+   "title": "One ovary loosened into its ovarioles with the needle",
+   "film": "0:45-1:51",
+   "weight": 0.1,
+   "after": [
+    "in_drop"
+   ],
+   "when": [
+    "any",
+    [
+     "joint",
+     "ovary_a",
+     "sheath_a",
+     "<=",
+     0.93
+    ],
+    [
+     "joint",
+     "ovary_b",
+     "sheath_b",
+     "<=",
+     0.93
+    ]
+   ]
+  }
+ ],
+ "protect": [
+  {
+   "organ": "ovary_a",
+   "depth": 2,
+   "under": [
+    "abdomen_wall"
+   ],
+   "until": "opened",
+   "free": 0.05,
+   "cap": 0.3,
+   "worst": 0.7
+  },
+  {
+   "organ": "ovary_b",
+   "depth": 2,
+   "under": [
+    "abdomen_wall"
+   ],
+   "until": "opened",
+   "free": 0.05,
+   "cap": 0.3,
+   "worst": 0.6
+  },
+  {
+   "organ": "midgut",
+   "depth": 1,
+   "under": [
+    "abdomen_wall"
+   ],
+   "free": 0.15,
+   "cap": 0.5,
+   "worst": 0.12
+  }
+ ],
+ "destroyed_if": [
+  {
+   "why": "an ovary was crushed or torn apart",
+   "when": [
+    "any",
+    [
+     "harm",
+     "ovary_a",
+     ">=",
+     0.35
+    ],
+    [
+     "all",
+     [
+      "harm",
+      "ovary_b",
+      ">=",
+      0.35
+     ],
+     [
+      "span",
+      [
+       "ovary_b",
+       "sheath_b"
+      ],
+      ">=",
+      0.07
+     ]
+    ]
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "ovary_development",
+   "weight": 0.3,
+   "type": "choice",
+   "choices": [
+    "both_grown",
+    "one_rudimentary"
+   ],
+   "truth": "ovaries",
+   "question": "Are both ovaries grown, or is one only a rudiment (no yolky eggs, a fraction of the other's size)?",
+   "evidence": {
+    "both_grown": {
+     "max_width_um": 3000,
+     "shows": [
+      [
+       "organ",
+       "ovary_a",
+       2500,
+       40,
+       6000
+      ],
+      [
+       "organ",
+       "ovary_b",
+       2500,
+       40,
+       6000
+      ]
+     ]
+    },
+    "one_rudimentary": {
+     "max_width_um": 3000,
+     "shows": [
+      [
+       "organ",
+       "ovary_a",
+       2500,
+       40,
+       6000
+      ],
+      [
+       "organ",
+       "ovary_b",
+       60,
+       4,
+       900
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "uterine_egg",
+   "weight": 0.3,
+   "type": "choice",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "truth": "uterine_egg",
+   "question": "Was a full-grown egg waiting in the uterus (the tube that runs between the two dark spermathecae and the tail)?",
+   "evidence": {
+    "yes": {
+     "max_width_um": 2200,
+     "shows": [
+      [
+       "feat",
+       "uterine_egg",
+       400,
+       10,
+       1500
+      ]
+     ]
+    },
+    "no": {
+     "max_width_um": 2200,
+     "shows": [
+      [
+       "organ",
+       "uterus",
+       400,
+       12,
+       2500
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mature_eggs",
+   "weight": 0.4,
+   "type": "number",
+   "tol": 2,
+   "truth": "mature_eggs",
+   "question": "How many mature eggs (full length, smooth, white, about 0.43 mm long) do the two ovaries hold together? Some lie under others; an ovary that has been loosened and looked at in both lights shows more. Do not count an egg in the uterus.",
+   "evidence": {
+    "*": {
+     "max_width_um": 2000,
+     "shows": [
+      [
+       "feat",
+       "mature_eggs",
+       2500,
+       50
+      ]
+     ]
+    }
+   },
+   "part": 3
+  }
+ ],
+ "setup": {
+  "bench_minutes": 40,
+  "dish": [
+   0.13,
+   0.135,
+   0.125
+  ],
+  "zones": {
+   "saline_drop": {
+    "x": -2400,
+    "y": -3500,
+    "r": 1100
+   }
+  }
+ },
+ "opened_when": [
+  "any",
+  [
+   "parted",
+   "terminal_segments",
+   "abdomen_wall"
+  ],
+  [
+   "parted",
+   "abdomen_wall",
+   "thorax"
+  ],
+  [
+   "torn",
+   "abdomen_wall",
+   ">=",
+   0.01
+  ]
+ ]
+}

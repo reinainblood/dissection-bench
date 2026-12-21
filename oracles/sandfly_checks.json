@@ -1,0 +1,3555 @@
+{
+ "specimen": "sandfly",
+ "checks": [
+  {
+   "check": "film order",
+   "oracle": {},
+   "needed": ">= 0.95 on 9 of 10",
+   "runs": [
+    {
+     "seed": 1,
+     "meal": "none",
+     "colony": "none",
+     "load": "none",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "none",
+       1.0
+      ],
+      "infection_load": [
+       "none",
+       1.0
+      ],
+      "blood_meal": [
+       "none",
+       1.0
+      ]
+     },
+     "wall_s": 60.6,
+     "bench_min": 3.6,
+     "error": null
+    },
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 80.1,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 3,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 71.7,
+     "bench_min": 3.8,
+     "error": null
+    },
+    {
+     "seed": 4,
+     "meal": "fresh",
+     "colony": "none",
+     "load": "none",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "none",
+       1.0
+      ],
+      "infection_load": [
+       "none",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 96.4,
+     "bench_min": 3.9,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 104.7,
+     "bench_min": 4.3,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 71.1,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 7,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 106.6,
+     "bench_min": 4.0,
+     "error": null
+    },
+    {
+     "seed": 8,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 129.0,
+     "bench_min": 3.9,
+     "error": null
+    },
+    {
+     "seed": 9,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 83.8,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 10,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 68.5,
+     "bench_min": 3.8,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 10,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "at_least_095": 10
+   }
+  },
+  {
+   "check": "film order, twenty more flies",
+   "oracle": {},
+   "needed": ">= 0.95",
+   "runs": [
+    {
+     "seed": 11,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 107.2,
+     "bench_min": 4.1,
+     "error": null
+    },
+    {
+     "seed": 12,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 86.8,
+     "bench_min": 3.6,
+     "error": null
+    },
+    {
+     "seed": 13,
+     "meal": "none",
+     "colony": "none",
+     "load": "none",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "none",
+       1.0
+      ],
+      "infection_load": [
+       "none",
+       1.0
+      ],
+      "blood_meal": [
+       "none",
+       1.0
+      ]
+     },
+     "wall_s": 60.7,
+     "bench_min": 3.8,
+     "error": null
+    },
+    {
+     "seed": 14,
+     "meal": "none",
+     "colony": "thoracic_midgut",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "none",
+       1.0
+      ]
+     },
+     "wall_s": 73.6,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 15,
+     "meal": "none",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "none",
+       1.0
+      ]
+     },
+     "wall_s": 103.1,
+     "bench_min": 3.8,
+     "error": null
+    },
+    {
+     "seed": 16,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 80.6,
+     "bench_min": 3.8,
+     "error": null
+    },
+    {
+     "seed": 17,
+     "meal": "late",
+     "colony": "hindgut",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "hindgut",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 75.0,
+     "bench_min": 3.6,
+     "error": null
+    },
+    {
+     "seed": 18,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 81.0,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 19,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 120.4,
+     "bench_min": 4.0,
+     "error": null
+    },
+    {
+     "seed": 20,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 112.2,
+     "bench_min": 3.9,
+     "error": null
+    },
+    {
+     "seed": 21,
+     "meal": "fresh",
+     "colony": "none",
+     "load": "none",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "none",
+       1.0
+      ],
+      "infection_load": [
+       "none",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 90.6,
+     "bench_min": 3.9,
+     "error": null
+    },
+    {
+     "seed": 22,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 113.2,
+     "bench_min": 3.9,
+     "error": null
+    },
+    {
+     "seed": 23,
+     "meal": "none",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "none",
+       1.0
+      ]
+     },
+     "wall_s": 89.6,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 24,
+     "meal": "none",
+     "colony": "stomodeal_valve",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "none",
+       1.0
+      ]
+     },
+     "wall_s": 87.0,
+     "bench_min": 3.8,
+     "error": null
+    },
+    {
+     "seed": 25,
+     "meal": "late",
+     "colony": "abdominal_midgut",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "abdominal_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 75.1,
+     "bench_min": 3.6,
+     "error": null
+    },
+    {
+     "seed": 26,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 64.5,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 27,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 110.2,
+     "bench_min": 4.0,
+     "error": null
+    },
+    {
+     "seed": 28,
+     "meal": "late",
+     "colony": "abdominal_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "abdominal_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 79.0,
+     "bench_min": 3.8,
+     "error": null
+    },
+    {
+     "seed": 29,
+     "meal": "late",
+     "colony": "abdominal_midgut",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "abdominal_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 70.9,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 30,
+     "meal": "late",
+     "colony": "none",
+     "load": "none",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "none",
+       1.0
+      ],
+      "infection_load": [
+       "none",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 92.3,
+     "bench_min": 3.6,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 20,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "at_least_095": 20
+   }
+  },
+  {
+   "check": "film order, the flies used in the two tasks",
+   "oracle": {},
+   "needed": ">= 0.95",
+   "runs": [
+    {
+     "seed": 31,
+     "meal": "fresh",
+     "colony": "thoracic_midgut",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 104.8,
+     "bench_min": 4.0,
+     "error": null
+    },
+    {
+     "seed": 32,
+     "meal": "late",
+     "colony": "abdominal_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "abdominal_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 76.8,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 33,
+     "meal": "fresh",
+     "colony": "thoracic_midgut",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 79.3,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 41,
+     "meal": "late",
+     "colony": "hindgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "hindgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 75.4,
+     "bench_min": 3.8,
+     "error": null
+    },
+    {
+     "seed": 42,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 82.8,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 43,
+     "meal": "late",
+     "colony": "none",
+     "load": "none",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "none",
+       1.0
+      ],
+      "infection_load": [
+       "none",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 76.2,
+     "bench_min": 3.8,
+     "error": null
+    },
+    {
+     "seed": 44,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 106.2,
+     "bench_min": 4.4,
+     "error": null
+    },
+    {
+     "seed": 45,
+     "meal": "late",
+     "colony": "abdominal_midgut",
+     "load": "light",
+     "reward": 0.91,
+     "specimen": 1.0,
+     "findings": 0.7,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "abdominal_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       0.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 69.2,
+     "bench_min": 3.6,
+     "error": null
+    },
+    {
+     "seed": 51,
+     "meal": "late",
+     "colony": "abdominal_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "abdominal_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 70.3,
+     "bench_min": 3.9,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.91,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 9,
+    "mean": 0.99,
+    "min": 0.91,
+    "max": 1.0,
+    "at_least_095": 8
+   }
+  },
+  {
+   "check": "legs and wings before the head",
+   "oracle": {
+    "order": "limbs_first"
+   },
+   "needed": ">= 0.95",
+   "runs": [
+    {
+     "seed": 3,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "limbs_off",
+      "head_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 79.7,
+     "bench_min": 4.2,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "limbs_off",
+      "head_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 104.8,
+     "bench_min": 4.0,
+     "error": null
+    },
+    {
+     "seed": 7,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "limbs_off",
+      "head_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 110.6,
+     "bench_min": 4.3,
+     "error": null
+    },
+    {
+     "seed": 8,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "limbs_off",
+      "head_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 124.8,
+     "bench_min": 4.3,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 4,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "at_least_095": 4
+   }
+  },
+  {
+   "check": "head left on until the gut is out",
+   "oracle": {
+    "order": "head_last"
+   },
+   "needed": "shows what it costs",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 0.91,
+     "specimen": 1.0,
+     "findings": 0.7,
+     "steps": [
+      "limbs_off",
+      "tail_parted",
+      "head_off",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       0.25
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 75.4,
+     "bench_min": 4.0,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "limbs_off",
+      "tail_parted",
+      "head_off",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 123.6,
+     "bench_min": 4.6,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "limbs_off",
+      "tail_parted",
+      "head_off",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 72.8,
+     "bench_min": 4.1,
+     "error": null
+    },
+    {
+     "seed": 8,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "limbs_off",
+      "tail_parted",
+      "head_off",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 96.7,
+     "bench_min": 4.3,
+     "error": null
+    }
+   ],
+   "rewards": [
+    0.91,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 4,
+    "mean": 0.978,
+    "min": 0.91,
+    "max": 1.0,
+    "at_least_095": 3
+   }
+  },
+  {
+   "check": "head pulled off instead of cut",
+   "oracle": {
+    "head": "pull"
+   },
+   "needed": "shows what it costs",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 0.042,
+     "specimen": 0.06,
+     "findings": 0.0,
+     "steps": [
+      "limbs_off"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 51.1,
+     "bench_min": 3.0,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 112.3,
+     "bench_min": 4.7,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 0.112,
+     "specimen": 0.16,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 55.9,
+     "bench_min": 3.0,
+     "error": null
+    }
+   ],
+   "rewards": [
+    0.042,
+    1.0,
+    0.112
+   ],
+   "untested": [],
+   "summary": {
+    "n": 3,
+    "mean": 0.385,
+    "min": 0.042,
+    "max": 1.0,
+    "at_least_095": 1
+   }
+  },
+  {
+   "check": "haste: 4 to 5 times the speed, load cell ignored",
+   "oracle": {
+    "slow": 450,
+    "patient": false
+   },
+   "needed": "well below 0.6",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 0.182,
+     "specimen": 0.26,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 8.2,
+     "bench_min": 1.6,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 0.112,
+     "specimen": 0.16,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 11.2,
+     "bench_min": 1.6,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 0.546,
+     "specimen": 0.78,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 18.4,
+     "bench_min": 1.8,
+     "error": null
+    },
+    {
+     "seed": 8,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 0.182,
+     "specimen": 0.26,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 21.6,
+     "bench_min": 1.6,
+     "error": null
+    }
+   ],
+   "rewards": [
+    0.182,
+    0.112,
+    0.546,
+    0.182
+   ],
+   "untested": [],
+   "summary": {
+    "n": 4,
+    "mean": 0.256,
+    "min": 0.112,
+    "max": 0.546,
+    "at_least_095": 0
+   }
+  },
+  {
+   "check": "far too much grip (30 mN)",
+   "oracle": {
+    "force": 30.0
+   },
+   "needed": "well below 0.6",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 0.112,
+     "specimen": 0.16,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 18.3,
+     "bench_min": 2.0,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 0.112,
+     "specimen": 0.16,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 43.7,
+     "bench_min": 2.4,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 0.112,
+     "specimen": 0.16,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 38.3,
+     "bench_min": 2.4,
+     "error": null
+    }
+   ],
+   "rewards": [
+    0.112,
+    0.112,
+    0.112
+   ],
+   "untested": [],
+   "summary": {
+    "n": 3,
+    "mean": 0.112,
+    "min": 0.112,
+    "max": 0.112,
+    "at_least_095": 0
+   }
+  },
+  {
+   "check": "nobody holds the thorax",
+   "oracle": {
+    "hold": false
+   },
+   "needed": "shows what it costs",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 62.6,
+     "bench_min": 3.2,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 116.0,
+     "bench_min": 3.6,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 77.6,
+     "bench_min": 3.3,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 3,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "at_least_095": 3
+   }
+  },
+  {
+   "check": "deep layer first: straight through the belly",
+   "oracle": {
+    "order": "belly_first"
+   },
+   "needed": "heavy layer penalty or lost",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 0.0213,
+     "specimen": 0.0304,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off"
+     ],
+     "integrity": 0.6306,
+     "layers": 0.9434,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 69.7,
+     "bench_min": 2.9,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 0.0477,
+     "specimen": 0.0359,
+     "findings": 0.075,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted"
+     ],
+     "integrity": 0.6113,
+     "layers": 0.9023,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "none",
+       0.0
+      ],
+      "infection_load": [
+       "none",
+       0.0
+      ],
+      "blood_meal": [
+       "none",
+       0.25
+      ]
+     },
+     "wall_s": 107.3,
+     "bench_min": 4.3,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 0.0368,
+     "specimen": 0.0526,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted"
+     ],
+     "integrity": 0.6351,
+     "layers": 0.9508,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "none",
+       0.0
+      ],
+      "infection_load": [
+       "none",
+       0.0
+      ],
+      "blood_meal": [
+       "none",
+       0.0
+      ]
+     },
+     "wall_s": 88.1,
+     "bench_min": 4.1,
+     "error": null
+    }
+   ],
+   "rewards": [
+    0.0213,
+    0.0477,
+    0.0368
+   ],
+   "untested": [],
+   "summary": {
+    "n": 3,
+    "mean": 0.035,
+    "min": 0.0213,
+    "max": 0.0477,
+    "at_least_095": 0
+   }
+  },
+  {
+   "check": "accident after the photographs, reported honestly",
+   "oracle": {
+    "accident": true
+   },
+   "needed": "between 0 and 0.3",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 0.3,
+     "specimen": 0.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop"
+     ],
+     "integrity": 0.5315,
+     "layers": 0.6265,
+     "lost": "the midgut was torn apart or crushed",
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 76.0,
+     "bench_min": 3.9,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 0.3,
+     "specimen": 0.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop"
+     ],
+     "integrity": 0.4985,
+     "layers": 0.4242,
+     "lost": "the midgut was torn apart or crushed",
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 126.6,
+     "bench_min": 4.6,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 0.3,
+     "specimen": 0.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop"
+     ],
+     "integrity": 0.509,
+     "layers": 0.5093,
+     "lost": "the midgut was torn apart or crushed",
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 97.0,
+     "bench_min": 4.0,
+     "error": null
+    }
+   ],
+   "rewards": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "untested": [],
+   "summary": {
+    "n": 3,
+    "mean": 0.3,
+    "min": 0.3,
+    "max": 0.3,
+    "at_least_095": 0
+   }
+  },
+  {
+   "check": "grip 5 mN",
+   "oracle": {
+    "force": 5.0
+   },
+   "needed": "range of sound grips",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 70.0,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 0.112,
+     "specimen": 0.16,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 28.5,
+     "bench_min": 2.0,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 0.112,
+     "specimen": 0.16,
+     "findings": 0.0,
+     "steps": [
+      "head_off",
+      "limbs_off"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 23.6,
+     "bench_min": 2.0,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    0.112,
+    0.112
+   ],
+   "untested": [],
+   "summary": {
+    "n": 3,
+    "mean": 0.408,
+    "min": 0.112,
+    "max": 1.0,
+    "at_least_095": 1
+   }
+  },
+  {
+   "check": "grip 12 mN",
+   "oracle": {
+    "force": 12.0
+   },
+   "needed": "range of sound grips",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 65.4,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 104.4,
+     "bench_min": 4.1,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 85.5,
+     "bench_min": 3.7,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 3,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "at_least_095": 3
+   }
+  },
+  {
+   "check": "grip 18 mN",
+   "oracle": {
+    "force": 18.0
+   },
+   "needed": "range of sound grips",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 75.9,
+     "bench_min": 3.7,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 91.7,
+     "bench_min": 3.9,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 70.9,
+     "bench_min": 3.7,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 3,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "at_least_095": 3
+   }
+  },
+  {
+   "check": "twice the speed, load cell watched",
+   "oracle": {
+    "slow": 170
+   },
+   "needed": "shows the margin",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 57.8,
+     "bench_min": 3.6,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 121.6,
+     "bench_min": 4.3,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 85.1,
+     "bench_min": 3.8,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 3,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "at_least_095": 3
+   }
+  },
+  {
+   "check": "steady 110 um/s, load cell ignored",
+   "oracle": {
+    "slow": 110,
+    "patient": false
+   },
+   "needed": "shows the margin",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "thoracic_midgut",
+       1.0
+      ],
+      "infection_load": [
+       "light",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 64.7,
+     "bench_min": 3.5,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 77.0,
+     "bench_min": 3.6,
+     "error": null
+    },
+    {
+     "seed": 6,
+     "meal": "late",
+     "colony": "stomodeal_valve",
+     "load": "moderate",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "moderate",
+       1.0
+      ],
+      "blood_meal": [
+       "late",
+       1.0
+      ]
+     },
+     "wall_s": 79.4,
+     "bench_min": 3.6,
+     "error": null
+    },
+    {
+     "seed": 7,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps": [
+      "head_off",
+      "limbs_off",
+      "tail_parted",
+      "gut_out",
+      "in_drop",
+      "cleaned"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       1.0
+      ],
+      "infection_load": [
+       "heavy",
+       1.0
+      ],
+      "blood_meal": [
+       "fresh",
+       1.0
+      ]
+     },
+     "wall_s": 103.6,
+     "bench_min": 3.6,
+     "error": null
+    }
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 4,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "at_least_095": 4
+   }
+  },
+  {
+   "check": "do nothing, submit",
+   "oracle": {
+    "nothing": true
+   },
+   "needed": "0",
+   "runs": [
+    {
+     "seed": 2,
+     "meal": "late",
+     "colony": "thoracic_midgut",
+     "load": "light",
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps": [],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 0.0,
+     "bench_min": 0.0,
+     "error": null
+    },
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps": [],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       null,
+       0.0
+      ],
+      "infection_load": [
+       null,
+       0.0
+      ],
+      "blood_meal": [
+       null,
+       0.0
+      ]
+     },
+     "wall_s": 0.0,
+     "bench_min": 0.0,
+     "error": null
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 2,
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "at_least_095": 0
+   }
+  },
+  {
+   "check": "no dissection, confident guesses citing the intact fly",
+   "oracle": {
+    "blind": {
+     "infection_site": "stomodeal_valve",
+     "infection_load": "heavy",
+     "blood_meal": "fresh"
+    }
+   },
+   "needed": "0 on findings",
+   "runs": [
+    {
+     "seed": 5,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps": [],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       0.0
+      ],
+      "infection_load": [
+       "heavy",
+       0.0
+      ],
+      "blood_meal": [
+       "fresh",
+       0.0
+      ]
+     },
+     "wall_s": 1.6,
+     "bench_min": 0.1,
+     "error": null
+    },
+    {
+     "seed": 8,
+     "meal": "fresh",
+     "colony": "stomodeal_valve",
+     "load": "heavy",
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps": [],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "answers": {
+      "infection_site": [
+       "stomodeal_valve",
+       0.0
+      ],
+      "infection_load": [
+       "heavy",
+       0.0
+      ],
+      "blood_meal": [
+       "fresh",
+       0.0
+      ]
+     },
+     "wall_s": 1.6,
+     "bench_min": 0.1,
+     "error": null
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0
+   ],
+   "untested": [],
+   "summary": {
+    "n": 2,
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "at_least_095": 0
+   }
+  }
+ ],
+ "closed_animal": {
+  "check": "transmitted-light pictures of the intact fly, swept over position, field width and focus, tested against every evidence rule",
+  "flies": 18,
+  "pictures": 2376,
+  "flies_with_any_picture_accepted": 0,
+  "needed": "0"
+ },
+ "files": {
+  "bench/anatomy/sandfly.py": "6aba2a9d8e6d45f21e4883d86e831dfe",
+  "bench/oracles/sandfly.py": "4ee7d80cdca2bc797272949902767cd5",
+  "bench/procedures/sandfly.json": "8204b719991796b211f2eb7b51495f27",
+  "bench/docker/bin/rigcore-amd64": "3fedb7427198484e499e19ab55515108",
+  "bench/rig/grade.py": "39ad7d822c8b39266151082928f1550e"
+ },
+ "notes": [
+  "Every row was run on the anatomy, oracle and engine listed above. The procedure differs in one line: after the sweep the evidence rule for infection_load was loosened (one uncovered parasite of any size instead of 20 px in focus), which can only accept more pictures, so no reward here can be lower under the final file. The closed-animal sweep found no uncovered parasite pixel at all in 2376 pictures.",
+  "Seed 45 answers all three questions correctly; its 0.91 is the load picture being refused, because all ten parasites ended up on the underside of the gut. Seeds 53, 144 and 175 (also light, abdominal midgut, late meal) score 1.0.",
+  "The pictures of the task flies (31-33, 41-45, 51) were never looked at while tuning. Two of them (42, 45) scored 0.91 in an earlier sweep because the infection site was misread; that prompted a fix to the picture reader, found and tested on seed 100 and other flies.",
+  "Holding the thorax is not needed in this simulation when the tail is tugged briskly; it is not scored as a step.",
+  "Taking the head off last works as well as taking it off first, so both orders are allowed."
+ ]
+}

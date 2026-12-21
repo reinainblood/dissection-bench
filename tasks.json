@@ -1,0 +1,176 @@
+[
+ {
+  "slug": "sandfly-midgut-film",
+  "kind": "film",
+  "specimen": "sandfly",
+  "seeds": [
+   41,
+   42,
+   43,
+   17,
+   144
+  ],
+  "title": "Sand fly midgut: from the film to a program",
+  "summary": "Watch a person remove a sand fly's midgut and write a program that does it on a robot, on flies it has never seen.",
+  "brief": "The specimens are female sand flies (*Phlebotomus papatasi*) from an infection experiment: dead, in saline, belly down, head toward the right. From each one the lab wants the midgut in one piece, from the stomodeal valve (the thickened ring at the front end) to where the hindgut begins, lying in the saline drop, and three answers read from it. Hindgut, Malpighian tubules, crop and a bit of foregut may stay attached. Parasites, if there are any, carry a violet stain that shows in transmitted light.",
+  "card": "Sand fly midgut",
+  "blurb": "Behead it, hold the thorax, pull the tail, and the whole gut should follow in one string. Then read the infection through its wall.",
+  "practice_seeds": [
+   31,
+   32,
+   33
+  ],
+  "film_note": " The clip is 99 seconds long, has captions and ends with a labelled picture of the result."
+ },
+ {
+  "slug": "sandfly-midgut",
+  "kind": "bench",
+  "specimen": "sandfly",
+  "seeds": [
+   51
+  ],
+  "title": "Sand fly: take out the midgut",
+  "summary": "Remove the midgut of an infected sand fly in one piece with a two-armed robot and read the infection from it.",
+  "brief": "On the bench is one female sand fly (*Phlebotomus papatasi*) from an infection experiment: dead, in saline, belly down, head toward the right. The lab wants the midgut in one piece, from the stomodeal valve (the thickened ring at the front end) to where the hindgut begins, lying in the saline drop, and three answers read from it. Hindgut, Malpighian tubules, crop and a bit of foregut may stay attached. Parasites, if there are any, carry a violet stain that shows in transmitted light.",
+  "card": "Sand fly midgut",
+  "blurb": "Behead it, hold the thorax, pull the tail, and the whole gut should follow in one string. Then read the infection through its wall."
+ },
+ {
+  "slug": "butterfly-brain-film",
+  "kind": "film",
+  "specimen": "butterfly",
+  "seeds": [
+   41,
+   42,
+   43,
+   48,
+   53
+  ],
+  "title": "Butterfly brain: from the film to a program",
+  "summary": "Watch a person free a butterfly's brain and write a program that does it on a robot, on heads it has never seen.",
+  "brief": "The specimens are the heads of adult butterflies (*Bicyclus anynana*). Antennae are still on; palps and proboscis are gone, the scales are scraped off and the tissue has been fixed overnight. The head lies face up, antennae pointing away from you. They come from a mosaic eye-colour knockout, so the two eyes of one animal can differ. From each one the lab wants the whole brain, central brain with both optic lobes still attached, clean and white: no cuticle, no eye pigment, no capsule, as few air tubes on it as you can manage, resting in the clean drop. And four answers read from what you uncover.",
+  "card": "Butterfly brain",
+  "blurb": "Two large eyes sit on two soft lobes joined to the brain by thin stalks. Peel the eyes bit by bit, or lose a lobe with them.",
+  "practice_seeds": [
+   31,
+   32,
+   33
+  ],
+  "film_note": " It is the part of their film that shows an adult (the first 5:50, scaled to 720p, sound removed). The fixing step in the middle has already been done to your specimens.",
+  "film_file": "butterfly_brain_adult.mp4"
+ },
+ {
+  "slug": "butterfly-brain",
+  "kind": "bench",
+  "specimen": "butterfly",
+  "seeds": [
+   52
+  ],
+  "title": "Butterfly: free the brain",
+  "summary": "Free the brain of an adult butterfly, optic lobes attached, with a two-armed robot and read four findings from it.",
+  "brief": "On the bench is the head of an adult butterfly (*Bicyclus anynana*). Antennae are still on; palps and proboscis are gone, the scales are scraped off and the tissue has been fixed overnight. The head lies face up, antennae pointing away from you. It comes from a mosaic eye-colour knockout, so the two eyes of one animal can differ. The lab wants the whole brain, central brain with both optic lobes still attached, clean and white: no cuticle, no eye pigment, no capsule, as few air tubes on it as you can manage, resting in the clean drop. And four answers read from what you uncover.",
+  "card": "Butterfly brain",
+  "blurb": "Two large eyes sit on two soft lobes joined to the brain by thin stalks. Peel the eyes bit by bit, or lose a lobe with them."
+ },
+ {
+  "slug": "larva-fillet-film",
+  "kind": "film",
+  "specimen": "larva",
+  "seeds": [
+   43,
+   45,
+   47,
+   48,
+   50
+  ],
+  "title": "Fruit fly larva fillet: from the film to a program",
+  "summary": "Watch a person fillet a fruit fly larva and write a program that does it on a robot, on larvae it has never seen.",
+  "brief": "The specimens are third-instar fruit fly larvae (*Drosophila melanogaster*), dead, back up, head toward the left. From each one the lab wants a fillet: the body wall with its muscle layer opened along the back, spread flat, held by pins at the ends and the corners, and emptied, so that the muscles lie bare. And three answers read from the opened animal.",
+  "card": "Fruit fly larva fillet",
+  "blurb": "Pin both ends, cut along the back, fold the wall out flat, empty it. The muscle you want is one layer under the gut you don't.",
+  "practice_seeds": [
+   31,
+   32,
+   33
+  ],
+  "film_note": " The clip is 108 seconds long and has captions; the last frames show the finished preparation."
+ },
+ {
+  "slug": "larva-fillet",
+  "kind": "bench",
+  "specimen": "larva",
+  "seeds": [
+   42
+  ],
+  "title": "Fruit fly larva: make a fillet",
+  "summary": "Open, spread, pin and empty a fruit fly larva with a two-armed robot without harming the muscle layer.",
+  "brief": "On the bench is one third-instar fruit fly larva (*Drosophila melanogaster*), dead, back up, head toward the left. The lab wants a fillet: the body wall with its muscle layer opened along the back, spread flat, held by pins at the ends and the corners, and emptied, so that the muscles lie bare. And three answers read from the opened animal.",
+  "card": "Fruit fly larva fillet",
+  "blurb": "Pin both ends, cut along the back, fold the wall out flat, empty it. The muscle you want is one layer under the gut you don't."
+ },
+ {
+  "slug": "fly-ovaries-film",
+  "kind": "film",
+  "specimen": "ovary",
+  "seeds": [
+   31,
+   32,
+   37,
+   38,
+   40
+  ],
+  "title": "Fruit fly ovaries: from the film to a program",
+  "summary": "Watch a person take out a fruit fly's ovaries and write a program that does it on a robot, on flies it has never seen.",
+  "brief": "The specimens are adult female fruit flies (*Drosophila melanogaster*), dead, in saline, on their backs, head toward the right. From each one the lab wants both ovaries, whole, out of the body, with nothing hanging on them, resting in the clean drop, no gut or cuticle beside them; then one of them loosened with the needle until its ovarioles lie apart. And three answers about what she was carrying.",
+  "card": "Fruit fly ovaries",
+  "blurb": "The gut comes first and drags its tubules along. The ovaries are full of eggs and burst when pinched.",
+  "practice_seeds": [
+   34,
+   35,
+   44
+  ],
+  "film_note": " The clip is 111 seconds long. A drawing of the reproductive system appears from 0:38."
+ },
+ {
+  "slug": "fly-ovaries",
+  "kind": "bench",
+  "specimen": "ovary",
+  "seeds": [
+   33
+  ],
+  "title": "Fruit fly: take out the ovaries",
+  "summary": "Take both ovaries out of a fruit fly whole with a two-armed robot, tease one apart and count what she carried.",
+  "brief": "On the bench is one adult female fruit fly (*Drosophila melanogaster*), dead, in saline, on her back, head toward the right. The lab wants both ovaries, whole, out of the body, with nothing hanging on them, resting in the clean drop, no gut or cuticle beside them; then one of them loosened with the needle until its ovarioles lie apart. And three answers about what she was carrying.",
+  "card": "Fruit fly ovaries",
+  "blurb": "The gut comes first and drags its tubules along. The ovaries are full of eggs and burst when pinched."
+ },
+ {
+  "slug": "ant-brain",
+  "kind": "bench",
+  "specimen": "ant",
+  "seeds": [
+   57
+  ],
+  "title": "Harvester ant: take out the brain",
+  "summary": "Take the brain out of a harvester ant's head whole, optic lobes attached, with a two-armed robot and measure it.",
+  "brief": "On the bench is the head of a red harvester ant worker (*Pogonomyrmex barbatus*), alone, in buffer, face up, jaws toward the left. Her own left side is therefore toward the bottom of the picture. One antenna is still on. The lab wants her brain out of the capsule, whole, with both optic lobes still on it, and clean: no capsule, no jaw muscle, no mouthparts. And three answers read from it.",
+  "card": "Harvester ant brain",
+  "blurb": "Built on an X-ray scan of a real ant. The brain sits behind armour and is packed in jaw muscle stronger than it is."
+ },
+ {
+  "slug": "moth-determination",
+  "kind": "bench",
+  "specimen": "moth",
+  "seeds": [
+   50
+  ],
+  "title": "Cactus moth: which one is it, and has she mated?",
+  "summary": "Open a cleared moth abdomen with a two-armed robot and determine species, matings and duct length from the genitalia.",
+  "brief": "On the bench is the abdomen of a female moth caught at a prickly pear. Cactus moths of different origin look alike from outside, and the answer sits in the genitalia. The abdomen has been softened and cleared in KOH, brushed clean and lies belly up, cut open at the front end, tail toward the left. `/app/moth_key.md` has the key. The marked area is working space and is not graded. Say which species she is, how many times she has mated (each mating leaves a spermatophore in the corpus bursae) and how long her ductus bursae is.",
+  "card": "Cactus moth determination",
+  "blurb": "Species, matings and one measurement, read from structures that tear like wet tissue paper. The evidence counts even if she doesn't survive it.",
+  "files": [
+   "procedures/moth_key.md"
+  ]
+ }
+]

@@ -1,0 +1,1 @@
+{"setup": {"bench_minutes": 40, "dish": [0.13, 0.135, 0.125], "zones": {"saline_drop": {"x": -2400, "y": -3500, "r": 1100}}}, "specimens": ["practice-1.json", "practice-2.json", "practice-3.json"], "practice": true}

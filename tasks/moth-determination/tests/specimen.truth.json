@@ -1,0 +1,41 @@
+{
+ "species": "undescribed_near_melitara",
+ "signum": "speck",
+ "ductus": "slender",
+ "corpus": "elongate",
+ "ductus_um": 1892.7,
+ "spermatophores": 3,
+ "sex": "female",
+ "scale": 1.076,
+ "yaw": -9.5,
+ "soft": 1.035,
+ "seed": 50,
+ "offset": [
+  -304.0,
+  39.0
+ ],
+ "feats": {
+  "signum": 1,
+  "spermatophore_1": 2,
+  "spermatophore_2": 3,
+  "spermatophore_3": 4
+ },
+ "organs": [
+  "sternites",
+  "tergites",
+  "pleura",
+  "segment_8",
+  "ovipositor",
+  "apophyses",
+  "ductus_bursae",
+  "corpus_bursae",
+  "signum",
+  "ostium",
+  "spermatophore",
+  "bursal_fluid",
+  "gut",
+  "residue"
+ ],
+ "particles": 9652,
+ "bonds": 32090
+}

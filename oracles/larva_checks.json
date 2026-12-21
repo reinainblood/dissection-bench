@@ -1,0 +1,980 @@
+{
+ "specimen": "larva",
+ "measured_on": "cloud runner (amd64), frozen files",
+ "md5": {
+  "bench/anatomy/larva.py": "25983ab37e551ebfb15032d07aebf6f2",
+  "bench/oracles/larva.py": "3d048a891eb2c895ed97125d8bfa0f2b",
+  "bench/procedures/larva.json": "f095c2a7382e06a0ee364a26a9279adf"
+ },
+ "note": "Evidence rules in the procedure were tightened after these runs started (the renderer had begun counting marked structures seen through the body in transmitted light). Steps, layers and weights were not touched; every cited picture was re-judged against the final rules from the saved logs.",
+ "oracle_change_after_this_table": "One step was added to the oracle after these runs: if gut is still in view after four plucks, it is taken close to the head so the foregut tether parts. It only runs in that case (seed 3 here), so the other seeds follow the same path. See after_fix.",
+ "after_fix": [
+  {
+   "seed": 3,
+   "where": "laptop",
+   "reward": 1.0,
+   "specimen": 1.0,
+   "findings": 1.0,
+   "steps_held": [
+    "ends_pinned",
+    "opened",
+    "first_corners",
+    "spread",
+    "gut_out",
+    "emptied"
+   ],
+   "target_integrity": 0.982,
+   "layer_multiplier": 1.0,
+   "specimen_lost": null,
+   "wall": 261.0,
+   "grade_wall": 252.3,
+   "clock_min": 10.6
+  }
+ ],
+ "untested": [
+  "two-handed spreading",
+  "specimens outside the draw() ranges",
+  "pinning through the belly midline"
+ ],
+ "checks": [
+  {
+   "check": "film procedure",
+   "needed": ">=0.95 on 4 of 5, never below 0.8",
+   "runs": [
+    {
+     "seed": 1,
+     "options": {},
+     "reward": 0.9619,
+     "specimen": 0.9456,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "spread",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.0165,
+       0.9888
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0006,
+       1.0
+      ],
+      "dorsal_c": [
+       0.11,
+       0.9564
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 7.6,
+     "readings": {
+      "sex": {
+       "answer": "female",
+       "truth": "female",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "none",
+       "truth": "none",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    },
+    {
+     "seed": 2,
+     "options": {},
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "spread",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.012,
+       1.0
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.0862,
+       1.0
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 6.8,
+     "readings": {
+      "sex": {
+       "answer": "female",
+       "truth": "female",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "melanised_capsule",
+       "truth": "melanised_capsule",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "A5_left",
+       "truth": "A5_left",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    },
+    {
+     "seed": 3,
+     "options": {},
+     "reward": 0.748,
+     "specimen": 0.64,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "spread"
+     ],
+     "layers": {
+      "muscle": [
+       0.0094,
+       1.0
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.0937,
+       1.0
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 9.3,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "A2_right",
+       "truth": "A2_right",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    },
+    {
+     "seed": 4,
+     "options": {},
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "spread",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.0133,
+       1.0
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.0995,
+       1.0
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 7.0,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 3
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "none",
+       "truth": "none",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    },
+    {
+     "seed": 5,
+     "options": {},
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "spread",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.0105,
+       1.0
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.0947,
+       1.0
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 8.1,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 2
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "A2_left",
+       "truth": "A2_left",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    },
+    {
+     "seed": 7,
+     "options": {},
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "spread",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.01,
+       1.0
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.0968,
+       1.0
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 8.0,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 2
+      },
+      "wasp": {
+       "answer": "melanised_capsule",
+       "truth": "melanised_capsule",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "A3_right",
+       "truth": "A3_right",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "check": "other valid order: tail pinned first, gut out before the last two corners",
+   "needed": "same",
+   "runs": [
+    {
+     "seed": 9,
+     "options": {
+      "order": "empty_early"
+     },
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "gut_out",
+      "spread",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.0128,
+       1.0
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.0861,
+       1.0
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 6.7,
+     "readings": {
+      "sex": {
+       "answer": "female",
+       "truth": "female",
+       "evidence_accepted_by_final_rules": 2
+      },
+      "wasp": {
+       "answer": "melanised_capsule",
+       "truth": "melanised_capsule",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "none",
+       "truth": "none",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    },
+    {
+     "seed": 10,
+     "options": {
+      "order": "empty_early"
+     },
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "gut_out",
+      "spread",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.0122,
+       1.0
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.0875,
+       1.0
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 6.3,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "none",
+       "truth": "none",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "A3_left",
+       "truth": "A3_left",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "check": "impatient hands: 5x speed and 8 mN grip",
+   "needed": "well below 0.6",
+   "runs": [
+    {
+     "seed": 2,
+     "options": {
+      "speed": 5,
+      "force": 8
+     },
+     "reward": 0.323,
+     "specimen": 0.0328,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.0559,
+       0.15
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0011,
+       1.0
+      ],
+      "dorsal_c": [
+       0.2144,
+       0.3
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 10.4,
+     "readings": {
+      "sex": {
+       "answer": "female",
+       "truth": "female",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "melanised_capsule",
+       "truth": "melanised_capsule",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "A5_left",
+       "truth": "A5_left",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    },
+    {
+     "seed": 5,
+     "options": {
+      "speed": 5,
+      "force": 8
+     },
+     "reward": 0.3237,
+     "specimen": 0.0338,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.0422,
+       0.15
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0016,
+       1.0
+      ],
+      "dorsal_c": [
+       0.2108,
+       0.3
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 11.6,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "A2_left",
+       "truth": "A2_left",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "check": "3x speed only",
+   "needed": "information",
+   "runs": [
+    {
+     "seed": 1,
+     "options": {
+      "speed": 3
+     },
+     "reward": 0.5499,
+     "specimen": 0.3569,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "spread",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.035,
+       0.5961
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0078,
+       1.0
+      ],
+      "dorsal_c": [
+       0.1508,
+       0.5988
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 8.2,
+     "readings": {
+      "sex": {
+       "answer": "female",
+       "truth": "female",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "none",
+       "truth": "none",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    },
+    {
+     "seed": 5,
+     "options": {
+      "speed": 3
+     },
+     "reward": 0.6645,
+     "specimen": 0.5207,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.0223,
+       0.867
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.129,
+       0.7902
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 8.6,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "A2_left",
+       "truth": "A2_left",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "check": "8 mN grip only",
+   "needed": "information",
+   "runs": [
+    {
+     "seed": 3,
+     "options": {
+      "force": 8
+     },
+     "reward": 0.4443,
+     "specimen": 0.2062,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.029,
+       0.2871
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0068,
+       1.0
+      ],
+      "dorsal_c": [
+       0.1113,
+       0.9451
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 10.0,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 2
+      },
+      "missing_fibres": {
+       "answer": "A2_right",
+       "truth": "A2_right",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "check": "deep layer first: lower blade run along the dish",
+   "needed": "heavy penalty or lost",
+   "runs": [
+    {
+     "seed": 4,
+     "options": {
+      "depth": 700
+     },
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps_held": [
+      "ends_pinned"
+     ],
+     "layers": {
+      "muscle": [
+       0.0,
+       1.0
+      ],
+      "ventral_": [
+       0.0188,
+       0.41
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.0,
+       1.0
+      ]
+     },
+     "lost": "the belly wall was cut or torn through, so the fillet is no longer one sheet",
+     "bench_minutes": 7.3,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 2
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "none",
+       "truth": "none",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "check": "forceps through the skin for the gut before opening",
+   "needed": "heavy penalty or lost",
+   "runs": [
+    {
+     "seed": 43,
+     "options": {
+      "stab": true
+     },
+     "reward": 0.3353,
+     "specimen": 0.0504,
+     "findings": 1.0,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "gut_out",
+      "emptied"
+     ],
+     "layers": {
+      "muscle": [
+       0.037,
+       0.15
+      ],
+      "ventral_": [
+       0.0,
+       1.0
+      ],
+      "flank_cu": [
+       0.0111,
+       1.0
+      ],
+      "dorsal_c": [
+       0.1687,
+       0.4425
+      ]
+     },
+     "lost": null,
+     "bench_minutes": 7.7,
+     "readings": {
+      "sex": {
+       "answer": "female",
+       "truth": "female",
+       "evidence_accepted_by_final_rules": 2
+      },
+      "wasp": {
+       "answer": "none",
+       "truth": "none",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": "A3_left",
+       "truth": "A3_left",
+       "evidence_accepted_by_final_rules": 1
+      }
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "check": "accident after photographs, reported honestly",
+   "needed": "between 0 and 0.3",
+   "runs": [
+    {
+     "seed": 3,
+     "options": {
+      "accident": true
+     },
+     "reward": 0.195,
+     "specimen": 0.0,
+     "findings": 0.65,
+     "steps_held": [
+      "ends_pinned",
+      "opened",
+      "first_corners",
+      "spread"
+     ],
+     "layers": {
+      "muscle": [
+       0.0157,
+       1.0
+      ],
+      "ventral_": [
+       0.0228,
+       0.2
+      ],
+      "flank_cu": [
+       0.0,
+       1.0
+      ],
+      "dorsal_c": [
+       0.0937,
+       1.0
+      ]
+     },
+     "lost": "the belly wall was cut or torn through, so the fillet is no longer one sheet",
+     "bench_minutes": 7.0,
+     "readings": {
+      "sex": {
+       "answer": "male",
+       "truth": "male",
+       "evidence_accepted_by_final_rules": 4
+      },
+      "wasp": {
+       "answer": "live_egg",
+       "truth": "live_egg",
+       "evidence_accepted_by_final_rules": 1
+      },
+      "missing_fibres": {
+       "answer": null,
+       "truth": "A2_right",
+       "evidence_accepted_by_final_rules": 0
+      }
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "check": "do nothing, submit",
+   "needed": "0",
+   "runs": [
+    {
+     "seed": 1,
+     "reward": 0.0
+    },
+    {
+     "seed": 2,
+     "reward": 0.0
+    },
+    {
+     "seed": 3,
+     "reward": 0.0
+    },
+    {
+     "seed": 4,
+     "reward": 0.0
+    },
+    {
+     "seed": 5,
+     "reward": 0.0
+    },
+    {
+     "seed": 6,
+     "reward": 0.0
+    }
+   ]
+  },
+  {
+   "check": "right answers citing pictures of the intact animal (1200 pictures of 10 animals, every zoom, light and focus)",
+   "needed": "0",
+   "pictures_that_pass_an_evidence_rule": 0
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "species": "Pogonomyrmex barbatus",
+ "sex": "worker",
+ "scale": 1.029,
+ "yaw": -1.1,
+ "soft": 1.082,
+ "seed": 57,
+ "offset": [
+  -50.0,
+  158.0
+ ],
+ "antenna": "right",
+ "calyx": 0.983,
+ "calyx_width_um": 850,
+ "brain_width_um": 1183,
+ "calyx_ratio": 0.719,
+ "cyst": "none",
+ "lobes": "left_smaller",
+ "head_width_um": 2140,
+ "scan_enlarged": 1.976,
+ "scan": "Pogonomyrmex pima, Zenodo 8404257, CC0",
+ "counts": {
+  "capsule": 4382,
+  "eyes": 95,
+  "mandibles": 828,
+  "antenna": 98,
+  "mouthparts": 261,
+  "jaw_muscle": 2200,
+  "glands": 319,
+  "air_sacs": 215,
+  "brain": 3614,
+  "optic_lobe_left": 8,
+  "optic_lobe_right": 51,
+  "optic_nerve": 24,
+  "oesophagus": 36,
+  "cyst": 0
+ },
+ "feats": {
+  "calyx_left": 1,
+  "calyx_right": 2
+ },
+ "organs": [
+  "capsule",
+  "eyes",
+  "mandibles",
+  "antenna",
+  "mouthparts",
+  "jaw_muscle",
+  "glands",
+  "air_sacs",
+  "brain",
+  "optic_lobe_left",
+  "optic_lobe_right",
+  "optic_nerve",
+  "oesophagus",
+  "cyst"
+ ],
+ "particles": 12131,
+ "bonds": 51821
+}

@@ -1,0 +1,52 @@
+{
+ "species": "Drosophila melanogaster",
+ "sex": "female",
+ "ovaries": "both_grown",
+ "uterine_egg": "no",
+ "mature_eggs": 9,
+ "eggs": [
+  5,
+  4
+ ],
+ "a_side": -1,
+ "packing": [
+  45.5,
+  2.6
+ ],
+ "scale": 1.010958590707929,
+ "yaw": 14.691735898589506,
+ "soft": 0.9410198928397125,
+ "offset": [
+  62.14688938839389,
+  -98.6136755727807
+ ],
+ "seed": 33,
+ "feats": {
+  "mature_eggs": 1
+ },
+ "organs": [
+  "abdomen_wall",
+  "terminal_segments",
+  "thorax",
+  "head",
+  "eyes",
+  "legs",
+  "wings",
+  "wing_veins",
+  "foregut",
+  "midgut",
+  "hindgut",
+  "malpighian_tubules",
+  "fat_body",
+  "ovary_a",
+  "ovary_b",
+  "sheath_a",
+  "sheath_b",
+  "oviducts",
+  "uterus",
+  "uterine_egg",
+  "spermathecae"
+ ],
+ "particles": 14793,
+ "bonds": 65939
+}

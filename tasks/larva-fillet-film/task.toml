@@ -1,0 +1,38 @@
+schema_version = "1.5"
+artifacts = ["/app"]
+
+[task]
+name = "dissection-bench/larva-fillet-film"
+version = "0.2.0"
+description = "Watch a person fillet a fruit fly larva and write a program that does it on a robot, on larvae it has never seen."
+
+[metadata]
+domain = "life sciences"
+license = "Apache-2.0"
+subdomain = "entomology"
+kind = "film"
+specimen = "Drosophila melanogaster, third-instar larva"
+film = "Manchester Fly Facility, University of Manchester, CC BY 4.0"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+
+[[environment.mcp_servers]]
+name = "rig"
+transport = "streamable-http"
+url = "http://rig:8900/mcp"
+
+[verifier]
+timeout_sec = 5400.0
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 8
+memory_mb = 16384
+network_mode = "no-network"

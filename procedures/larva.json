@@ -1,0 +1,494 @@
+{
+ "specimen": "Drosophila melanogaster, third-instar larva",
+ "film": {
+  "file": "larva_fillet.mov",
+  "by": "Manchester Fly Facility, University of Manchester",
+  "doi": "10.6084/m9.figshare.1344809",
+  "licence": "CC BY 4.0"
+ },
+ "mode": "specimen",
+ "findings_share": 0.3,
+ "lost_cap": 0.3,
+ "target": {
+  "organs": [
+   "dorsal_cuticle",
+   "flank_cuticle",
+   "ventral_cuticle",
+   "muscle"
+  ],
+  "destroyed_below": 0.55,
+  "full_at": 0.94
+ },
+ "steps": [
+  {
+   "id": "ends_pinned",
+   "title": "Larva pinned down at both ends",
+   "film": "0:05-0:22",
+   "weight": 0.1,
+   "when": [
+    "all",
+    [
+     "pinned",
+     "head_end",
+     ">=",
+     1
+    ],
+    [
+     "pinned",
+     "tail_end",
+     ">=",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "opened",
+   "title": "Body wall cut open along the back",
+   "film": "0:22-0:37",
+   "weight": 0.2,
+   "after": [],
+   "when": [
+    "any",
+    [
+     "torn",
+     "dorsal_cuticle",
+     ">=",
+     0.03
+    ],
+    [
+     "torn",
+     "flank_cuticle",
+     ">=",
+     0.017
+    ]
+   ]
+  },
+  {
+   "id": "first_corners",
+   "title": "First two corners of the wall stretched out and pinned",
+   "film": "0:39-0:57",
+   "weight": 0.1,
+   "after": [
+    "opened"
+   ],
+   "when": [
+    "pinned",
+    [
+     "dorsal_cuticle",
+     "flank_cuticle",
+     "muscle"
+    ],
+    ">=",
+    2
+   ]
+  },
+  {
+   "id": "gut_out",
+   "title": "Gut taken out of the body",
+   "film": "1:32-1:41",
+   "weight": 0.12,
+   "after": [
+    "opened"
+   ],
+   "when": [
+    "all",
+    [
+     "separated",
+     "midgut",
+     "muscle"
+    ],
+    [
+     "separated",
+     "midgut",
+     "tail_end"
+    ]
+   ]
+  },
+  {
+   "id": "spread",
+   "title": "Wall lying open and flat, held by a pin at every corner",
+   "film": "0:57-1:31",
+   "weight": 0.24,
+   "final": true,
+   "after": [
+    "opened"
+   ],
+   "when": [
+    "all",
+    [
+     "pinned",
+     [
+      "dorsal_cuticle",
+      "flank_cuticle",
+      "muscle"
+     ],
+     ">=",
+     4
+    ],
+    [
+     "covered",
+     "ventral_cuticle",
+     [
+      "dorsal_cuticle",
+      "flank_cuticle"
+     ],
+     "<=",
+     0.25
+    ],
+    [
+     "span",
+     [
+      "dorsal_cuticle",
+      "flank_cuticle",
+      "ventral_cuticle",
+      "muscle"
+     ],
+     ">=",
+     2.6
+    ]
+   ]
+  },
+  {
+   "id": "emptied",
+   "title": "Muscle layer bare: gut and fat body gone",
+   "film": "1:32-1:43",
+   "weight": 0.24,
+   "final": true,
+   "after": [
+    "opened"
+   ],
+   "when": [
+    "all",
+    [
+     "covered",
+     [
+      "dorsal_cuticle",
+      "flank_cuticle",
+      "ventral_cuticle",
+      "muscle"
+     ],
+     [
+      "foregut",
+      "midgut",
+      "hindgut",
+      "malpighian_tubules",
+      "fat_body"
+     ],
+     "<=",
+     0.06
+    ],
+    [
+     "foreign",
+     [
+      "dorsal_cuticle",
+      "flank_cuticle",
+      "ventral_cuticle",
+      "muscle"
+     ],
+     [
+      "head_end",
+      "tail_end",
+      "mouth_hooks",
+      "spiracles",
+      "cns",
+      "trachea",
+      "salivary_glands",
+      "gonads",
+      "wasp"
+     ],
+     "<=",
+     120
+    ]
+   ]
+  }
+ ],
+ "protect": [
+  {
+   "organ": "muscle",
+   "depth": 1,
+   "under": [
+    "midgut",
+    "fat_body"
+   ],
+   "until": "first_corners",
+   "free": 0.016,
+   "cap": 0.04,
+   "worst": 0.85
+  },
+  {
+   "organ": "ventral_cuticle",
+   "depth": 2,
+   "under": [
+    "muscle"
+   ],
+   "until": "gut_out",
+   "free": 0.004,
+   "cap": 0.02,
+   "worst": 0.8
+  },
+  {
+   "organ": "flank_cuticle",
+   "depth": 1,
+   "under": [
+    "muscle"
+   ],
+   "free": 0.015,
+   "cap": 0.1,
+   "worst": 0.5
+  },
+  {
+   "organ": "dorsal_cuticle",
+   "depth": 0,
+   "under": [],
+   "free": 0.105,
+   "cap": 0.08,
+   "worst": 0.7
+  }
+ ],
+ "destroyed_if": [
+  {
+   "why": "the belly wall was cut or torn through, so the fillet is no longer one sheet",
+   "when": [
+    "torn",
+    "ventral_cuticle",
+    ">=",
+    0.018
+   ]
+  },
+  {
+   "why": "the body wall was torn into pieces",
+   "when": [
+    "integrity",
+    [
+     "dorsal_cuticle",
+     "flank_cuticle",
+     "ventral_cuticle",
+     "muscle"
+    ],
+    "<=",
+    0.55
+   ]
+  },
+  {
+   "why": "the muscle layer was shredded",
+   "when": [
+    "harm",
+    "muscle",
+    ">=",
+    0.3
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "sex",
+   "weight": 0.3,
+   "type": "choice",
+   "choices": [
+    "male",
+    "female"
+   ],
+   "truth": "sex",
+   "question": "Sex of the larva, from the gonads: one pale, glossy body sits in the fat on each side at about abdominal segment A5. In males they are large ovals (more than 150 um long), in females small dots (under 100 um).",
+   "evidence": {
+    "*": {
+     "light": "ring",
+     "max_width_um": 2600,
+     "shows": [
+      [
+       "organ",
+       "gonads",
+       100,
+       3,
+       700
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "wasp",
+   "weight": 0.35,
+   "type": "choice",
+   "choices": [
+    "none",
+    "live_egg",
+    "melanised_capsule"
+   ],
+   "truth": "wasp",
+   "near": {
+    "live_egg": {
+     "melanised_capsule": 0.4
+    },
+    "melanised_capsule": {
+     "live_egg": 0.4
+    }
+   },
+   "question": "Parasitoid wasp in the body cavity, once the gut is out: none, live_egg (pale, smooth, sausage-shaped), or melanised_capsule (dark brown, lumpy: the larva's blood cells have killed it). Evidence: for a wasp, a ring-light picture of it; for none, a transmitted-light picture of the emptied belly side. Field no wider than 3000 um.",
+   "evidence": {
+    "live_egg": {
+     "light": "ring",
+     "max_width_um": 3000,
+     "shows": [
+      [
+       "feat",
+       "wasp_body",
+       400,
+       7,
+       1200
+      ]
+     ]
+    },
+    "melanised_capsule": {
+     "light": "ring",
+     "max_width_um": 3000,
+     "shows": [
+      [
+       "feat",
+       "wasp_body",
+       400,
+       7,
+       1200
+      ]
+     ]
+    },
+    "none": {
+     "light": "transmitted",
+     "max_width_um": 3000,
+     "shows": [
+      [
+       "feat",
+       "belly_floor",
+       6000,
+       40
+      ],
+      [
+       "organ",
+       "muscle",
+       20000,
+       250
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "missing_fibres",
+   "weight": 0.35,
+   "type": "choice",
+   "choices": [
+    "none",
+    "A2_left",
+    "A2_right",
+    "A3_left",
+    "A3_right",
+    "A4_left",
+    "A4_right",
+    "A5_left",
+    "A5_right"
+   ],
+   "truth": "fibres",
+   "near": {
+    "A2_left": {
+     "A2_right": 0.4,
+     "A3_left": 0.3
+    },
+    "A2_right": {
+     "A2_left": 0.4,
+     "A3_right": 0.3
+    },
+    "A3_left": {
+     "A3_right": 0.4,
+     "A2_left": 0.3,
+     "A4_left": 0.3
+    },
+    "A3_right": {
+     "A3_left": 0.4,
+     "A2_right": 0.3,
+     "A4_right": 0.3
+    },
+    "A4_left": {
+     "A4_right": 0.4,
+     "A3_left": 0.3,
+     "A5_left": 0.3
+    },
+    "A4_right": {
+     "A4_left": 0.4,
+     "A3_right": 0.3,
+     "A5_right": 0.3
+    },
+    "A5_left": {
+     "A5_right": 0.4,
+     "A4_left": 0.3
+    },
+    "A5_right": {
+     "A5_left": 0.4,
+     "A4_right": 0.3
+    }
+   },
+   "question": "Are the two ventral longitudinal muscles next to the midline (muscles 6 and 7) missing from one half-segment between A2 and A5? Give the segment and the larva's own left or right side (dorsal side up, head pointing away from you, left is on your left), or none.",
+   "evidence": {
+    "none": {
+     "light": "transmitted",
+     "max_width_um": 3000,
+     "shows": [
+      [
+       "organ",
+       "muscle",
+       60000,
+       900
+      ]
+     ]
+    },
+    "*": {
+     "light": "transmitted",
+     "max_width_um": 3000,
+     "shows": [
+      [
+       "feat",
+       "gap_site",
+       1500,
+       18
+      ],
+      [
+       "organ",
+       "muscle",
+       20000,
+       250
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "setup": {
+  "bench_minutes": 45,
+  "dish": [
+   0.085,
+   0.085,
+   0.085
+  ],
+  "zones": {}
+ },
+ "opened_when": [
+  "any",
+  [
+   "torn",
+   "dorsal_cuticle",
+   ">=",
+   0.01
+  ],
+  [
+   "torn",
+   "flank_cuticle",
+   ">=",
+   0.01
+  ],
+  [
+   "torn",
+   "ventral_cuticle",
+   ">=",
+   0.01
+  ]
+ ]
+}

@@ -1,0 +1,37 @@
+schema_version = "1.5"
+artifacts = [{source = "/rig/log/bench.jsonl", service = "rig"}]
+
+[task]
+name = "dissection-bench/sandfly-midgut"
+version = "0.1.0"
+description = "Remove the midgut of an infected sand fly in one piece with a two-armed robot and read the infection from it."
+
+[metadata]
+domain = "life sciences"
+subdomain = "entomology"
+kind = "bench"
+specimen = "Phlebotomus papatasi, female"
+film = "Barbora Vojtkova, Charles University (CLIMOS), CC BY 4.0"
+
+[agent]
+timeout_sec = 10800.0
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+
+[[environment.mcp_servers]]
+name = "rig"
+transport = "streamable-http"
+url = "http://rig:8900/mcp"
+
+[verifier]
+timeout_sec = 5400.0
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 2
+memory_mb = 4096
+network_mode = "no-network"

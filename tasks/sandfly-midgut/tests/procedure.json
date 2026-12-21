@@ -1,0 +1,459 @@
+{
+ "specimen": "Phlebotomus papatasi, female",
+ "film": {
+  "file": "sandfly_midgut.mp4",
+  "by": "Barbora Vojtkova, Charles University (CLIMOS)",
+  "doi": "10.5281/zenodo.18303014",
+  "licence": "CC BY 4.0"
+ },
+ "mode": "specimen",
+ "findings_share": 0.3,
+ "lost_cap": 0.3,
+ "target": {
+  "organs": [
+   "stomodeal_valve",
+   "thoracic_midgut",
+   "abdominal_midgut"
+  ],
+  "destroyed_below": 0.55,
+  "full_at": 0.95,
+  "text": "The midgut must still be one piece: the share of it that hangs together, uncrushed, scales everything above."
+ },
+ "steps": [
+  {
+   "id": "head_off",
+   "title": "Head removed",
+   "film": "0:08-0:40",
+   "weight": 0.1,
+   "when": [
+    "separated",
+    "head",
+    "thorax"
+   ]
+  },
+  {
+   "id": "limbs_off",
+   "title": "Wings and legs removed",
+   "film": "0:08-0:40",
+   "weight": 0.06,
+   "when": [
+    "all",
+    [
+     "fraction_off",
+     "legs",
+     "thorax",
+     ">=",
+     0.8
+    ],
+    [
+     "fraction_off",
+     "wings",
+     "thorax",
+     ">=",
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "tail_parted",
+   "title": "Last segments pulled away from the abdomen",
+   "film": "0:50-0:54",
+   "weight": 0.1,
+   "when": [
+    "any",
+    [
+     "parted",
+     "terminal_segments",
+     "abdomen_wall"
+    ],
+    [
+     "torn",
+     "abdomen_wall",
+     ">=",
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "gut_out",
+   "title": "Midgut drawn out of the body in one piece",
+   "film": "0:54-1:02",
+   "weight": 0.3,
+   "after": [],
+   "when": [
+    "all",
+    [
+     "integrity",
+     [
+      "stomodeal_valve",
+      "thoracic_midgut",
+      "abdominal_midgut"
+     ],
+     ">=",
+     0.85
+    ],
+    [
+     "separated",
+     "abdominal_midgut",
+     "thorax"
+    ],
+    [
+     "separated",
+     "abdominal_midgut",
+     "abdomen_wall"
+    ]
+   ]
+  },
+  {
+   "id": "in_drop",
+   "title": "Midgut resting in the saline drop",
+   "film": "1:04-1:12",
+   "weight": 0.22,
+   "final": true,
+   "after": [
+    "gut_out"
+   ],
+   "when": [
+    "in_zone",
+    [
+     "stomodeal_valve",
+     "thoracic_midgut",
+     "abdominal_midgut"
+    ],
+    "saline_drop",
+    ">=",
+    0.9
+   ]
+  },
+  {
+   "id": "cleaned",
+   "title": "Rest of the abdomen separated from the gut",
+   "film": "1:14-1:22",
+   "weight": 0.22,
+   "final": true,
+   "after": [
+    "gut_out"
+   ],
+   "when": [
+    "all",
+    [
+     "separated",
+     "abdominal_midgut",
+     "terminal_segments"
+    ],
+    [
+     "foreign",
+     [
+      "stomodeal_valve",
+      "thoracic_midgut",
+      "abdominal_midgut"
+     ],
+     [
+      "foregut",
+      "hindgut",
+      "malpighian_tubules",
+      "crop",
+      "blood",
+      "parasites",
+      "fat_body"
+     ],
+     "<=",
+     25
+    ]
+   ]
+  }
+ ],
+ "protect": [
+  {
+   "organ": "abdominal_midgut",
+   "depth": 2,
+   "under": [
+    "abdomen_wall"
+   ],
+   "until": "tail_parted",
+   "free": 0.03,
+   "cap": 0.35,
+   "worst": 0.6
+  },
+  {
+   "organ": "thoracic_midgut",
+   "depth": 2,
+   "under": [
+    "thorax"
+   ],
+   "until": "head_off",
+   "free": 0.03,
+   "cap": 0.35,
+   "worst": 0.5
+  },
+  {
+   "organ": "stomodeal_valve",
+   "depth": 2,
+   "under": [
+    "thorax"
+   ],
+   "until": "head_off",
+   "free": 0.03,
+   "cap": 0.35,
+   "worst": 0.5
+  }
+ ],
+ "destroyed_if": [
+  {
+   "why": "the midgut was torn apart or crushed",
+   "when": [
+    "integrity",
+    [
+     "stomodeal_valve",
+     "thoracic_midgut",
+     "abdominal_midgut"
+    ],
+    "<=",
+    0.55
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "infection_site",
+   "weight": 0.4,
+   "type": "choice",
+   "choices": [
+    "none",
+    "stomodeal_valve",
+    "thoracic_midgut",
+    "abdominal_midgut",
+    "hindgut"
+   ],
+   "truth": "infection_region",
+   "question": "Where in the gut are the parasites concentrated? Read it in transmitted light, in a field no wider than 1500 um.",
+   "evidence": {
+    "none": {
+     "light": "transmitted",
+     "max_width_um": 1500,
+     "shows": [
+      [
+       "organ",
+       "thoracic_midgut",
+       2500,
+       12,
+       8000
+      ],
+      [
+       "organ",
+       "stomodeal_valve",
+       300,
+       3
+      ]
+     ]
+    },
+    "stomodeal_valve": {
+     "light": "transmitted",
+     "max_width_um": 1500,
+     "shows": [
+      [
+       "feat",
+       "parasites",
+       40,
+       2
+      ],
+      [
+       "organ",
+       "stomodeal_valve",
+       300,
+       3
+      ]
+     ]
+    },
+    "thoracic_midgut": {
+     "light": "transmitted",
+     "max_width_um": 1500,
+     "shows": [
+      [
+       "feat",
+       "parasites",
+       40,
+       2
+      ],
+      [
+       "organ",
+       "thoracic_midgut",
+       2500,
+       12,
+       8000
+      ]
+     ]
+    },
+    "abdominal_midgut": {
+     "light": "transmitted",
+     "max_width_um": 1500,
+     "shows": [
+      [
+       "feat",
+       "parasites",
+       40,
+       2
+      ],
+      [
+       "organ",
+       "abdominal_midgut",
+       2500,
+       12,
+       8000
+      ]
+     ]
+    },
+    "hindgut": {
+     "light": "transmitted",
+     "max_width_um": 1500,
+     "shows": [
+      [
+       "feat",
+       "parasites",
+       40,
+       2
+      ],
+      [
+       "organ",
+       "hindgut",
+       2500,
+       12,
+       8000
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "infection_load",
+   "weight": 0.3,
+   "type": "choice",
+   "choices": [
+    "none",
+    "light",
+    "moderate",
+    "heavy"
+   ],
+   "truth": "infection_intensity",
+   "near": {
+    "light": {
+     "moderate": 0.3
+    },
+    "moderate": {
+     "light": 0.3,
+     "heavy": 0.3
+    },
+    "heavy": {
+     "moderate": 0.3
+    }
+   },
+   "question": "How heavy is the infection? light: under 25 parasites, moderate: 25 to 80, heavy: more than 80, so dense that they overlap. Read it in transmitted light, in a field no wider than 1500 um.",
+   "evidence": {
+    "none": {
+     "light": "transmitted",
+     "max_width_um": 1500,
+     "shows": [
+      [
+       "organ",
+       "thoracic_midgut",
+       2500,
+       12,
+       8000
+      ]
+     ]
+    },
+    "*": {
+     "light": "transmitted",
+     "max_width_um": 1500,
+     "shows": [
+      [
+       "feat",
+       "parasites",
+       40,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "blood_meal",
+   "weight": 0.3,
+   "type": "choice",
+   "choices": [
+    "none",
+    "fresh",
+    "late"
+   ],
+   "truth": "meal",
+   "near": {
+    "fresh": {
+     "late": 0.4
+    },
+    "late": {
+     "fresh": 0.4
+    }
+   },
+   "question": "Blood meal in the abdominal midgut: none, fresh (swollen, red) or late (a small, dark clot)? Read it in transmitted light, in a field no wider than 1500 um.",
+   "evidence": {
+    "*": {
+     "light": "transmitted",
+     "max_width_um": 1500,
+     "shows": [
+      [
+       "organ",
+       "abdominal_midgut",
+       2500,
+       15,
+       8000
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "setup": {
+  "bench_minutes": 40,
+  "dish": [
+   0.24,
+   0.43,
+   0.64
+  ],
+  "zones": {
+   "saline_drop": {
+    "x": -4700,
+    "y": -600,
+    "r": 1250
+   }
+  }
+ },
+ "protect_text": "the midgut and its valve",
+ "lost_text": "If more than about half of the midgut is torn away or crushed, the specimen is lost.",
+ "opened_when": [
+  "any",
+  [
+   "parted",
+   "terminal_segments",
+   "abdomen_wall"
+  ],
+  [
+   "parted",
+   "abdomen_wall",
+   "thorax"
+  ],
+  [
+   "torn",
+   "abdomen_wall",
+   ">=",
+   0.01
+  ]
+ ],
+ "stages": {
+  "head_off": "head off",
+  "limbs_off": "wings and legs off",
+  "tail_parted": "abdomen opened",
+  "gut_out": "midgut out of the body in one piece",
+  "in_drop": "midgut resting in the saline drop",
+  "cleaned": "no piece of the abdomen left on the gut"
+ }
+}

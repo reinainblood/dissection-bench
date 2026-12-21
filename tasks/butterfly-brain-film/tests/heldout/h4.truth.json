@@ -1,0 +1,40 @@
+{
+ "species": "Bicyclus anynana",
+ "scale": 0.982,
+ "yaw": 3.4,
+ "soft": 1.003,
+ "seed": 48,
+ "offset": [
+  136,
+  107
+ ],
+ "left_eye_pigment": "orange",
+ "right_eye_pigment": "maroon",
+ "nodule": "optic_lobe_right",
+ "lobes": 0.964,
+ "central": 1.082,
+ "lobe_ratio": 1.314,
+ "air_tubes": 5,
+ "feats": {
+  "retina_left": 1,
+  "retina_right": 2,
+  "nodule_optic_lobe_right": 3
+ },
+ "organs": [
+  "antennae",
+  "frons",
+  "head_capsule",
+  "eye_cuticle_left",
+  "eye_cuticle_right",
+  "retina_left",
+  "retina_right",
+  "tracheae",
+  "oesophagus",
+  "gas_bubbles",
+  "optic_lobe_left",
+  "central_brain",
+  "optic_lobe_right"
+ ],
+ "particles": 10361,
+ "bonds": 37653
+}

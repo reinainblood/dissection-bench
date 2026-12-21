@@ -1,0 +1,482 @@
+{
+ "specimen": "Pogonomyrmex barbatus, worker, head only",
+ "film": {
+  "file": null,
+  "watch": "https://www.youtube.com/watch?v=89TXrhGXqYg",
+  "by": "Daniel Ari Friedman, 'Dissecting a Harvester Ant Brain (Pogonomyrmex barbatus)'",
+  "licence": "CC BY (watched only, no copy kept)"
+ },
+ "anatomy_source": {
+  "what": "brain outline, brain shading, muscle layout and cuticle distance from micro-CT of Pogonomyrmex pima, enlarged",
+  "doi": "10.5281/zenodo.8404257",
+  "by": "Toulkeridou et al. 2023",
+  "licence": "CC0"
+ },
+ "mode": "specimen",
+ "findings_share": 0.3,
+ "lost_cap": 0.3,
+ "target": {
+  "organs": [
+   "brain",
+   "optic_lobe_left",
+   "optic_lobe_right"
+  ],
+  "destroyed_below": 0.75,
+  "full_at": 0.96
+ },
+ "steps": [
+  {
+   "id": "capsule_open",
+   "title": "Head capsule cracked open and the brain laid bare",
+   "film": "0:05-0:15",
+   "weight": 0.08,
+   "when": [
+    "covered",
+    "brain",
+    [
+     "capsule",
+     "eyes"
+    ],
+    "<=",
+    0.5
+   ]
+  },
+  {
+   "id": "out_of_capsule",
+   "title": "Brain free of the head capsule",
+   "film": "0:15-0:17",
+   "weight": 0.12,
+   "after": [
+    "capsule_open"
+   ],
+   "when": [
+    "all",
+    [
+     "separated",
+     "brain",
+     "capsule"
+    ],
+    [
+     "foreign",
+     [
+      "brain",
+      "optic_lobe_left",
+      "optic_lobe_right"
+     ],
+     [
+      "mandibles",
+      "antenna",
+      "mouthparts",
+      "jaw_muscle",
+      "glands",
+      "air_sacs",
+      "optic_nerve",
+      "oesophagus",
+      "cyst"
+     ],
+     "<=",
+     150
+    ]
+   ]
+  },
+  {
+   "id": "plates_off",
+   "title": "Last plates and the antenna pulled off",
+   "film": "0:18-0:33",
+   "weight": 0.06,
+   "after": [
+    "capsule_open"
+   ],
+   "when": [
+    "all",
+    [
+     "separated",
+     "brain",
+     "antenna"
+    ],
+    [
+     "foreign",
+     [
+      "brain",
+      "optic_lobe_left",
+      "optic_lobe_right"
+     ],
+     [
+      "mandibles",
+      "mouthparts",
+      "jaw_muscle",
+      "glands",
+      "air_sacs",
+      "optic_nerve",
+      "oesophagus",
+      "cyst"
+     ],
+     "<=",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "muscle_off",
+   "title": "Jaw muscle teased off the brain",
+   "film": "0:33-1:03",
+   "weight": 0.14,
+   "after": [
+    "capsule_open"
+   ],
+   "when": [
+    "joint",
+    "brain",
+    "jaw_muscle",
+    "<=",
+    0.2
+   ]
+  },
+  {
+   "id": "freed",
+   "title": "Brain pulled free of the mouthparts, in one piece",
+   "film": "1:03-1:07",
+   "weight": 0.15,
+   "after": [
+    "capsule_open"
+   ],
+   "when": [
+    "all",
+    [
+     "separated",
+     "brain",
+     "mouthparts"
+    ],
+    [
+     "separated",
+     "brain",
+     "mandibles"
+    ],
+    [
+     "integrity",
+     [
+      "brain",
+      "optic_lobe_left",
+      "optic_lobe_right"
+     ],
+     ">=",
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "whole",
+   "title": "Brain whole, both optic lobes still on it",
+   "film": "1:09-1:36",
+   "weight": 0.25,
+   "final": true,
+   "after": [
+    "freed"
+   ],
+   "when": [
+    "all",
+    [
+     "joint",
+     "brain",
+     "optic_lobe_left",
+     ">=",
+     0.5
+    ],
+    [
+     "joint",
+     "brain",
+     "optic_lobe_right",
+     ">=",
+     0.5
+    ],
+    [
+     "integrity",
+     [
+      "brain",
+      "optic_lobe_left",
+      "optic_lobe_right"
+     ],
+     ">=",
+     0.93
+    ]
+   ]
+  },
+  {
+   "id": "mostly_clean",
+   "title": "Only a few scraps left on the brain",
+   "film": "1:07-1:09",
+   "weight": 0.1,
+   "final": true,
+   "after": [
+    "freed"
+   ],
+   "when": [
+    "all",
+    [
+     "foreign",
+     [
+      "brain",
+      "optic_lobe_left",
+      "optic_lobe_right"
+     ],
+     [
+      "optic_nerve",
+      "oesophagus",
+      "cyst",
+      "air_sacs"
+     ],
+     "<=",
+     300
+    ],
+    [
+     "covered",
+     "brain",
+     [
+      "capsule",
+      "eyes",
+      "jaw_muscle",
+      "glands",
+      "mouthparts",
+      "mandibles",
+      "antenna"
+     ],
+     "<=",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "clean",
+   "title": "Brain clean: nothing left hanging on it or lying over it",
+   "film": "1:09-1:36",
+   "weight": 0.1,
+   "final": true,
+   "after": [
+    "freed"
+   ],
+   "when": [
+    "all",
+    [
+     "foreign",
+     [
+      "brain",
+      "optic_lobe_left",
+      "optic_lobe_right"
+     ],
+     [
+      "optic_nerve",
+      "oesophagus",
+      "cyst",
+      "air_sacs"
+     ],
+     "<=",
+     40
+    ],
+    [
+     "covered",
+     "brain",
+     [
+      "capsule",
+      "eyes",
+      "jaw_muscle",
+      "glands",
+      "mouthparts",
+      "mandibles",
+      "antenna"
+     ],
+     "<=",
+     0.1
+    ]
+   ]
+  }
+ ],
+ "protect": [
+  {
+   "organ": "brain",
+   "depth": 3,
+   "under": [
+    "capsule",
+    "jaw_muscle",
+    "glands"
+   ],
+   "until": "capsule_open",
+   "free": 0.015,
+   "cap": 0.1,
+   "worst": 0.65
+  },
+  {
+   "organ": "optic_lobe_left",
+   "depth": 3,
+   "under": [
+    "capsule",
+    "jaw_muscle"
+   ],
+   "until": "out_of_capsule",
+   "free": 0.06,
+   "cap": 0.5,
+   "worst": 0.35
+  },
+  {
+   "organ": "optic_lobe_right",
+   "depth": 3,
+   "under": [
+    "capsule",
+    "jaw_muscle"
+   ],
+   "until": "out_of_capsule",
+   "free": 0.06,
+   "cap": 0.5,
+   "worst": 0.35
+  }
+ ],
+ "destroyed_if": [
+  {
+   "why": "the brain was torn apart or crushed",
+   "when": [
+    "integrity",
+    [
+     "brain",
+     "optic_lobe_left",
+     "optic_lobe_right"
+    ],
+    "<=",
+    0.75
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "calyx_ratio",
+   "weight": 0.4,
+   "type": "number",
+   "tol": 0.055,
+   "truth": "calyx_ratio",
+   "question": "Width across the two mushroom body calyces (the pair of domes at the back of the brain, outer edge to outer edge) divided by the width of the whole brain from optic lobe tip to optic lobe tip, both measured straight across the brain from above. Thin nerve stumps do not count.",
+   "evidence": {
+    "*": {
+     "max_width_um": 2700,
+     "shows": [
+      [
+       "feat",
+       "calyx_left",
+       4000,
+       60,
+       8000
+      ],
+      [
+       "feat",
+       "calyx_right",
+       4000,
+       60,
+       8000
+      ]
+     ],
+     "together": true
+    }
+   }
+  },
+  {
+   "id": "optic_lobes",
+   "weight": 0.3,
+   "type": "choice",
+   "choices": [
+    "equal",
+    "left_smaller",
+    "right_smaller"
+   ],
+   "truth": "lobes",
+   "question": "Are the two optic lobes the same size, or is one clearly shrunken? Left and right are the ant's own: as she arrived, left is toward negative y.",
+   "evidence": {
+    "*": {
+     "max_width_um": 2700,
+     "shows": [
+      [
+       "organ",
+       "optic_lobe_left",
+       150,
+       4,
+       1200
+      ],
+      [
+       "organ",
+       "optic_lobe_right",
+       150,
+       4,
+       1200
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cyst",
+   "weight": 0.3,
+   "type": "choice",
+   "choices": [
+    "none",
+    "left",
+    "right"
+   ],
+   "truth": "cyst",
+   "question": "Is there a dark, walled-off (melanised) cyst on the brain, and on which side? Left and right are the ant's own: as she arrived, left is toward negative y.",
+   "evidence": {
+    "none": {
+     "max_width_um": 2700,
+     "shows": [
+      [
+       "feat",
+       "calyx_left",
+       4000,
+       60,
+       8000
+      ],
+      [
+       "feat",
+       "calyx_right",
+       4000,
+       60,
+       8000
+      ],
+      [
+       "organ",
+       "brain",
+       20000,
+       250
+      ]
+     ]
+    },
+    "*": {
+     "max_width_um": 2700,
+     "shows": [
+      [
+       "organ",
+       "cyst",
+       200,
+       5,
+       900
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "setup": {
+  "bench_minutes": 45,
+  "dish": [
+   0.1,
+   0.105,
+   0.11
+  ],
+  "zones": {}
+ },
+ "opened_when": [
+  "covered",
+  "brain",
+  [
+   "capsule",
+   "eyes"
+  ],
+  "<=",
+  0.85
+ ]
+}

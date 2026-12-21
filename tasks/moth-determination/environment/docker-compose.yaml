@@ -1,0 +1,12 @@
+services:
+  main:
+    depends_on:
+      rig:
+        condition: service_healthy
+  rig:
+    build: ./rig
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8900/healthz', timeout=3)"]
+      interval: 2s
+      timeout: 5s
+      retries: 60

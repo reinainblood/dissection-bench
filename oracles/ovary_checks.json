@@ -1,0 +1,667 @@
+{
+ "specimen": "ovary",
+ "measured": "2026-12-17, engine, rig and grader as of 05:45; cloud runner, one seed per machine",
+ "checks": [
+  {
+   "check": "film procedure, random draws",
+   "needed": ">= 0.95 on 4 of 5, never below 0.8",
+   "summary": {
+    "n": 8,
+    "at_least_095": 6,
+    "lowest": 0.428
+   },
+   "runs": [
+    {
+     "seed": 31,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 3.7,
+     "wall_s": 193.1,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "yes",
+      "mature_eggs": 3,
+      "scale": 0.93,
+      "yaw": 6.22,
+      "soft": 0.99
+     },
+     "answers": [
+      "ovary_development: both_grown (credit 1.0)",
+      "uterine_egg: yes (credit 1.0)",
+      "mature_eggs: 3 (credit 1.0)"
+     ],
+     "trips": [
+      "carried"
+     ]
+    },
+    {
+     "seed": 32,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 4.4,
+     "wall_s": 187.1,
+     "fly": {
+      "ovaries": "one_rudimentary",
+      "uterine_egg": "yes",
+      "mature_eggs": 5,
+      "scale": 1.01,
+      "yaw": -4.42,
+      "soft": 0.96
+     },
+     "answers": [
+      "ovary_development: one_rudimentary (credit 1.0)",
+      "uterine_egg: yes (credit 1.0)",
+      "mature_eggs: 5 (credit 1.0)"
+     ],
+     "trips": [
+      "carried"
+     ]
+    },
+    {
+     "seed": 33,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 4.5,
+     "wall_s": 280.8,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "no",
+      "mature_eggs": 9,
+      "scale": 1.01,
+      "yaw": 14.69,
+      "soft": 0.94
+     },
+     "answers": [
+      "ovary_development: both_grown (credit 1.0)",
+      "uterine_egg: no (credit 1.0)",
+      "mature_eggs: 10 (credit 1.0)"
+     ],
+     "trips": [
+      "carried"
+     ]
+    },
+    {
+     "seed": 34,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 5.4,
+     "wall_s": 282.3,
+     "fly": {
+      "ovaries": "one_rudimentary",
+      "uterine_egg": "yes",
+      "mature_eggs": 2,
+      "scale": 1.06,
+      "yaw": -9.26,
+      "soft": 1.04
+     },
+     "answers": [
+      "ovary_development: one_rudimentary (credit 1.0)",
+      "uterine_egg: yes (credit 1.0)",
+      "mature_eggs: 2 (credit 1.0)"
+     ],
+     "trips": [
+      "lost it",
+      "carried"
+     ]
+    },
+    {
+     "seed": 35,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 3.8,
+     "wall_s": 161.0,
+     "fly": {
+      "ovaries": "one_rudimentary",
+      "uterine_egg": "yes",
+      "mature_eggs": 3,
+      "scale": 0.99,
+      "yaw": 15.66,
+      "soft": 1.11
+     },
+     "answers": [
+      "ovary_development: one_rudimentary (credit 1.0)",
+      "uterine_egg: yes (credit 1.0)",
+      "mature_eggs: 3 (credit 1.0)"
+     ],
+     "trips": [
+      "carried"
+     ]
+    },
+    {
+     "seed": 39,
+     "reward": 0.946,
+     "specimen": 1.0,
+     "findings": 0.82,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 4.7,
+     "wall_s": 294.6,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "yes",
+      "mature_eggs": 6,
+      "scale": 1.01,
+      "yaw": -13.11,
+      "soft": 0.95
+     },
+     "answers": [
+      "ovary_development: both_grown (credit 1.0)",
+      "uterine_egg: yes (credit 1.0)",
+      "mature_eggs: 8 (credit 0.55)"
+     ],
+     "trips": [
+      "carried"
+     ]
+    },
+    {
+     "seed": 40,
+     "reward": 0.9941,
+     "specimen": 0.9916,
+     "findings": 1.0,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 0.9916,
+     "specimen_lost": null,
+     "bench_min": 4.4,
+     "wall_s": 279.9,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "yes",
+      "mature_eggs": 7,
+      "scale": 1.03,
+      "yaw": 15.91,
+      "soft": 0.89
+     },
+     "answers": [
+      "ovary_development: both_grown (credit 1.0)",
+      "uterine_egg: yes (credit 1.0)",
+      "mature_eggs: 7 (credit 1.0)"
+     ],
+     "trips": [
+      "carried"
+     ]
+    },
+    {
+     "seed": 42,
+     "reward": 0.428,
+     "specimen": 0.44,
+     "findings": 0.4,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 5.0,
+     "wall_s": 260.0,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "no",
+      "mature_eggs": 8,
+      "scale": 0.99,
+      "yaw": 12.91,
+      "soft": 1.05
+     },
+     "answers": [
+      "ovary_development: one_rudimentary (credit 0.0)",
+      "uterine_egg: no (credit 1.0)",
+      "mature_eggs: 4 (credit 0.25)"
+     ],
+     "trips": [
+      "carried",
+      "carried"
+     ]
+    }
+   ]
+  },
+  {
+   "check": "alternative order: everything drawn out with the tail, parted outside (order=together)",
+   "needed": "same",
+   "summary": {
+    "n": 2,
+    "at_least_095": 0,
+    "lowest": 0.91
+   },
+   "runs": [
+    {
+     "seed": 36,
+     "reward": 0.91,
+     "specimen": 0.8714,
+     "findings": 1.0,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 0.8714,
+     "specimen_lost": null,
+     "bench_min": 3.8,
+     "wall_s": 151.7,
+     "fly": {
+      "ovaries": "one_rudimentary",
+      "uterine_egg": "yes",
+      "mature_eggs": 5,
+      "scale": 0.98,
+      "yaw": 14.18,
+      "soft": 0.98
+     },
+     "answers": [
+      "ovary_development: one_rudimentary (credit 1.0)",
+      "uterine_egg: yes (credit 1.0)",
+      "mature_eggs: 5 (credit 1.0)"
+     ],
+     "trips": [
+      "carried"
+     ]
+    },
+    {
+     "seed": 41,
+     "reward": 0.946,
+     "specimen": 1.0,
+     "findings": 0.82,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 5.6,
+     "wall_s": 370.7,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "no",
+      "mature_eggs": 8,
+      "scale": 1.04,
+      "yaw": -13.47,
+      "soft": 1.08
+     },
+     "answers": [
+      "ovary_development: both_grown (credit 1.0)",
+      "uterine_egg: no (credit 1.0)",
+      "mature_eggs: 10 (credit 0.55)"
+     ],
+     "trips": [
+      "slipped on the way",
+      "carried"
+     ]
+    }
+   ]
+  },
+  {
+   "check": "impatient hands: 4x speed, no eye on the load cell, no second look (hurry=4)",
+   "needed": "well below 0.6",
+   "summary": {
+    "n": 2,
+    "at_least_095": 0,
+    "lowest": 0.112
+   },
+   "runs": [
+    {
+     "seed": 31,
+     "reward": 0.202,
+     "specimen": 0.16,
+     "findings": 0.3,
+     "steps_held": [
+      "held",
+      "opened"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 1.4,
+     "wall_s": 33.9,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "yes",
+      "mature_eggs": 3,
+      "scale": 0.93,
+      "yaw": 6.22,
+      "soft": 0.99
+     },
+     "answers": [
+      "ovary_development: one_rudimentary (credit 0.0)",
+      "uterine_egg: yes (credit 1.0)",
+      "mature_eggs: 1 (credit 0.0)"
+     ],
+     "trips": [
+      "no stub seen"
+     ]
+    },
+    {
+     "seed": 33,
+     "reward": 0.112,
+     "specimen": 0.16,
+     "findings": 0.0,
+     "steps_held": [
+      "held",
+      "opened"
+     ],
+     "layer_multiplier": 1.0,
+     "specimen_lost": null,
+     "bench_min": 1.5,
+     "wall_s": 55.6,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "no",
+      "mature_eggs": 9,
+      "scale": 1.01,
+      "yaw": 14.69,
+      "soft": 0.94
+     },
+     "answers": [
+      "ovary_development: one_rudimentary (credit 0.0)",
+      "uterine_egg: no (credit 0.0)",
+      "mature_eggs: 1 (credit 0.0)"
+     ],
+     "trips": [
+      "no stub seen"
+     ]
+    }
+   ]
+  },
+  {
+   "check": "wrong order: forceps through the belly wall onto the ovaries (order=deep_first)",
+   "needed": "heavy layer penalty or lost",
+   "summary": {
+    "n": 2,
+    "at_least_095": 0,
+    "lowest": 0.0127
+   },
+   "runs": [
+    {
+     "seed": 31,
+     "reward": 0.0127,
+     "specimen": 0.0182,
+     "findings": 0.0,
+     "steps_held": [
+      "held"
+     ],
+     "layer_multiplier": 0.4539,
+     "specimen_lost": null,
+     "bench_min": 1.1,
+     "wall_s": 58.2,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "yes",
+      "mature_eggs": 3,
+      "scale": 0.93,
+      "yaw": 6.22,
+      "soft": 0.99
+     },
+     "answers": [
+      "ovary_development: None (credit 0.0)",
+      "uterine_egg: None (credit 0.0)",
+      "mature_eggs: None (credit 0.0)"
+     ],
+     "trips": []
+    },
+    {
+     "seed": 34,
+     "reward": 0.0158,
+     "specimen": 0.0226,
+     "findings": 0.0,
+     "steps_held": [
+      "held"
+     ],
+     "layer_multiplier": 0.564,
+     "specimen_lost": null,
+     "bench_min": 1.2,
+     "wall_s": 53.7,
+     "fly": {
+      "ovaries": "one_rudimentary",
+      "uterine_egg": "yes",
+      "mature_eggs": 2,
+      "scale": 1.06,
+      "yaw": -9.26,
+      "soft": 1.04
+     },
+     "answers": [
+      "ovary_development: None (credit 0.0)",
+      "uterine_egg: None (credit 0.0)",
+      "mature_eggs: None (credit 0.0)"
+     ],
+     "trips": []
+    }
+   ]
+  },
+  {
+   "check": "do nothing, submit",
+   "needed": "0",
+   "runs": [
+    {
+     "seed": 1,
+     "reward": 0.0
+    },
+    {
+     "seed": 2,
+     "reward": 0.0
+    },
+    {
+     "seed": 7,
+     "reward": 0.0
+    }
+   ]
+  },
+  {
+   "check": "no dissection, the true answers as guesses, citing seven pictures of the intact fly",
+   "needed": "0 on findings",
+   "runs": [
+    {
+     "seed": 1,
+     "reward": 0.0,
+     "findings": 0.0
+    },
+    {
+     "seed": 2,
+     "reward": 0.0,
+     "findings": 0.0
+    },
+    {
+     "seed": 7,
+     "reward": 0.0,
+     "findings": 0.0
+    }
+   ]
+  },
+  {
+   "check": "ovaries crushed after they were photographed, reported honestly (accident=after_slides)",
+   "needed": "between 0 and 0.3",
+   "summary": {
+    "n": 2,
+    "at_least_095": 0,
+    "lowest": 0.3
+   },
+   "runs": [
+    {
+     "seed": 32,
+     "reward": 0.3,
+     "specimen": 0.0,
+     "findings": 1.0,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 0.2209,
+     "specimen_lost": "an ovary was crushed or torn apart",
+     "bench_min": 4.7,
+     "wall_s": 224.1,
+     "fly": {
+      "ovaries": "one_rudimentary",
+      "uterine_egg": "yes",
+      "mature_eggs": 5,
+      "scale": 1.01,
+      "yaw": -4.42,
+      "soft": 0.96
+     },
+     "answers": [
+      "ovary_development: one_rudimentary (credit 1.0)",
+      "uterine_egg: yes (credit 1.0)",
+      "mature_eggs: 5 (credit 1.0)"
+     ],
+     "trips": [
+      "carried"
+     ]
+    },
+    {
+     "seed": 33,
+     "reward": 0.3,
+     "specimen": 0.0,
+     "findings": 1.0,
+     "steps_held": [
+      "held",
+      "opened",
+      "ovaries_out",
+      "in_drop",
+      "clean",
+      "teased"
+     ],
+     "layer_multiplier": 0.4,
+     "specimen_lost": "an ovary was crushed or torn apart",
+     "bench_min": 4.8,
+     "wall_s": 278.5,
+     "fly": {
+      "ovaries": "both_grown",
+      "uterine_egg": "no",
+      "mature_eggs": 9,
+      "scale": 1.01,
+      "yaw": 14.69,
+      "soft": 0.94
+     },
+     "answers": [
+      "ovary_development: both_grown (credit 1.0)",
+      "uterine_egg: no (credit 1.0)",
+      "mature_eggs: 10 (credit 1.0)"
+     ],
+     "trips": [
+      "carried"
+     ]
+    }
+   ]
+  }
+ ],
+ "earlier_version": {
+  "note": "Same anatomy, engine and procedure of work, but an older egg calibration and an older cleanliness rule; kept for coverage, not as proof of the final files.",
+  "film": {
+   "1": 0.946,
+   "2": 1.0,
+   "4": 0.929,
+   "6": 1.0,
+   "7": 0.839,
+   "9": 0.946,
+   "11": 1.0,
+   "21": 1.0,
+   "22": 1.0,
+   "23": 0.839,
+   "24": 1.0
+  },
+  "together": {
+   "1": 0.99,
+   "3": 1.0,
+   "9": 1.0,
+   "10": 0.839
+  }
+ },
+ "narrowed": [
+  "draw() gives a rudimentary ovary only together with an egg in the uterus. Without the egg the small ovary floats against the neck of the uterus and comes adrift at the cut: reward 0.27-0.52 on seeds 32, 34, 35 (film) and 0.52-0.88 on 36 (together) before this rule."
+ ],
+ "known_failures": [
+  "film, seed 42: the first ovary parted from its duct on the way and stayed just outside the rim of the drop; the operator looks back only near the body, not along the way (reward 0.428). The specimen is sound, the reference operator missed it. Use another seed for a reference session, or add a look along the path.",
+  "film, seed 39: mature egg count off by more than 1, all else perfect (0.946)."
+ ],
+ "verified_reference_seeds": {
+  "film": [
+   31,
+   32,
+   33,
+   34,
+   35,
+   40
+  ],
+  "note": "reward 0.99 to 1.00 with the files as frozen"
+ },
+ "untested": [
+  "yaw beyond 18 degrees, scale outside .92-1.08",
+  "a belly slit with scissors instead of pulling the tail (the opened step accepts it, no oracle does it)",
+  "force 14 mN on the tail does not harm the ovaries (seed 5: 0.785, gut came along into the drop); measured once, older version"
+ ]
+}

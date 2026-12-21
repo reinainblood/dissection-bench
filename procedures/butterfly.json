@@ -1,0 +1,494 @@
+{
+ "specimen": "Bicyclus anynana, adult, fixed head (palps and proboscis pulled, scales scraped, overnight in fixative)",
+ "film": {
+  "file": "butterfly_brain.mp4",
+  "by": "Yi Peng Toh, Emilie Dion, Antonia Monteiro, National University of Singapore",
+  "doi": "10.5281/zenodo.4911256",
+  "licence": "CC BY 4.0"
+ },
+ "mode": "specimen",
+ "findings_share": 0.3,
+ "lost_cap": 0.3,
+ "target": {
+  "organs": [
+   "optic_lobe_left",
+   "central_brain",
+   "optic_lobe_right"
+  ],
+  "destroyed_below": 0.55,
+  "full_at": 0.95
+ },
+ "steps": [
+  {
+   "id": "antennae_off",
+   "title": "Antennae pulled off",
+   "film": "1:24-1:30",
+   "weight": 0.05,
+   "when": [
+    "fraction_off",
+    "antennae",
+    "head_capsule",
+    ">=",
+    0.7
+   ]
+  },
+  {
+   "id": "window",
+   "title": "Cuticle between the two eyes opened, brain in view",
+   "film": "1:34-1:42",
+   "weight": 0.08,
+   "when": [
+    "fraction_off",
+    "frons",
+    "head_capsule",
+    ">=",
+    0.75
+   ]
+  },
+  {
+   "id": "cuticle_left",
+   "title": "Cuticle of the left eye peeled, bit by bit",
+   "film": "2:46-3:52 or 3:53-4:40",
+   "weight": 0.09,
+   "when": [
+    "all",
+    [
+     "fraction_off",
+     "eye_cuticle_left",
+     "optic_lobe_left",
+     ">=",
+     0.85
+    ],
+    [
+     "fraction_off",
+     "eye_cuticle_left",
+     "head_capsule",
+     ">=",
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "cuticle_right",
+   "title": "Cuticle of the right eye peeled, bit by bit",
+   "film": "2:46-3:52 or 3:53-4:40",
+   "weight": 0.09,
+   "when": [
+    "all",
+    [
+     "fraction_off",
+     "eye_cuticle_right",
+     "optic_lobe_right",
+     ">=",
+     0.85
+    ],
+    [
+     "fraction_off",
+     "eye_cuticle_right",
+     "head_capsule",
+     ">=",
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "retina_left",
+   "title": "Ommatidia and basement membrane scraped from the left optic lobe",
+   "film": "4:50-5:30",
+   "weight": 0.08,
+   "after": [
+    "cuticle_left"
+   ],
+   "when": [
+    "fraction_off",
+    "retina_left",
+    "optic_lobe_left",
+    ">=",
+    0.85
+   ]
+  },
+  {
+   "id": "retina_right",
+   "title": "Ommatidia and basement membrane scraped from the right optic lobe",
+   "film": "4:50-5:30",
+   "weight": 0.08,
+   "after": [
+    "cuticle_right"
+   ],
+   "when": [
+    "fraction_off",
+    "retina_right",
+    "optic_lobe_right",
+    ">=",
+    0.85
+   ]
+  },
+  {
+   "id": "brain_free",
+   "title": "Brain free of the head capsule with both optic lobes attached",
+   "film": "3:40-3:52, 5:13-5:37",
+   "weight": 0.09,
+   "after": [],
+   "when": [
+    "all",
+    [
+     "integrity",
+     [
+      "optic_lobe_left",
+      "central_brain",
+      "optic_lobe_right"
+     ],
+     ">=",
+     0.85
+    ],
+    [
+     "separated",
+     "central_brain",
+     "head_capsule"
+    ]
+   ]
+  },
+  {
+   "id": "clean",
+   "title": "Nothing but brain left in one piece: no cuticle, retina or capsule on it",
+   "film": "5:13-5:49",
+   "weight": 0.14,
+   "final": true,
+   "after": [
+    "brain_free",
+    "cuticle_left",
+    "cuticle_right"
+   ],
+   "when": [
+    "foreign",
+    [
+     "optic_lobe_left",
+     "central_brain",
+     "optic_lobe_right"
+    ],
+    [],
+    "<=",
+    80
+   ]
+  },
+  {
+   "id": "spotless",
+   "title": "Last air tubes picked off",
+   "film": "4:42-4:50, 5:37-5:49",
+   "weight": 0.08,
+   "final": true,
+   "after": [
+    "clean"
+   ],
+   "when": [
+    "foreign",
+    [
+     "optic_lobe_left",
+     "central_brain",
+     "optic_lobe_right"
+    ],
+    [],
+    "<=",
+    25
+   ]
+  },
+  {
+   "id": "in_drop",
+   "title": "Whole brain resting in the clean drop",
+   "film": "5:49",
+   "weight": 0.22,
+   "final": true,
+   "after": [
+    "brain_free",
+    "cuticle_left",
+    "cuticle_right"
+   ],
+   "when": [
+    "all",
+    [
+     "integrity",
+     [
+      "optic_lobe_left",
+      "central_brain",
+      "optic_lobe_right"
+     ],
+     ">=",
+     0.85
+    ],
+    [
+     "in_zone",
+     [
+      "optic_lobe_left",
+      "central_brain",
+      "optic_lobe_right"
+     ],
+     "clean_drop",
+     ">=",
+     0.95
+    ]
+   ]
+  }
+ ],
+ "protect": [
+  {
+   "organ": "central_brain",
+   "under": [
+    "frons",
+    "head_capsule"
+   ],
+   "until": "window",
+   "free": 0.05,
+   "cap": 0.12,
+   "worst": 0.7
+  },
+  {
+   "organ": "optic_lobe_left",
+   "under": [
+    "eye_cuticle_left",
+    "retina_left"
+   ],
+   "until": "cuticle_left",
+   "free": 0.05,
+   "cap": 0.12,
+   "worst": 0.7
+  },
+  {
+   "organ": "optic_lobe_right",
+   "under": [
+    "eye_cuticle_right",
+    "retina_right"
+   ],
+   "until": "cuticle_right",
+   "free": 0.05,
+   "cap": 0.12,
+   "worst": 0.7
+  }
+ ],
+ "destroyed_if": [
+  {
+   "why": "the brain was torn apart or crushed",
+   "when": [
+    "integrity",
+    [
+     "optic_lobe_left",
+     "central_brain",
+     "optic_lobe_right"
+    ],
+    "<=",
+    0.55
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "left_eye_pigment",
+   "weight": 0.15,
+   "type": "choice",
+   "choices": [
+    "maroon",
+    "orange"
+   ],
+   "truth": "left_eye_pigment",
+   "question": "Screening pigment in the retina of the left eye: maroon (wild type) or orange (ommochrome-deficient)? Left means the side toward negative x when the head arrived, however it lies later.",
+   "evidence": {
+    "*": {
+     "light": "ring",
+     "max_width_um": 4000,
+     "shows": [
+      [
+       "organ",
+       "retina_left",
+       2500,
+       20,
+       5000
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "right_eye_pigment",
+   "weight": 0.15,
+   "type": "choice",
+   "choices": [
+    "maroon",
+    "orange"
+   ],
+   "truth": "right_eye_pigment",
+   "question": "The same for the right eye (the side toward positive x on arrival).",
+   "evidence": {
+    "*": {
+     "light": "ring",
+     "max_width_um": 4000,
+     "shows": [
+      [
+       "organ",
+       "retina_right",
+       2500,
+       20,
+       5000
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nodule",
+   "weight": 0.35,
+   "type": "choice",
+   "choices": [
+    "none",
+    "optic_lobe_left",
+    "central_brain",
+    "optic_lobe_right"
+   ],
+   "truth": "nodule",
+   "question": "Is there a melanised (black) nodule in the brain surface, and where? Left and right as above.",
+   "evidence": {
+    "none": {
+     "light": "ring",
+     "max_width_um": 3500,
+     "shows": [
+      [
+       "organ",
+       "optic_lobe_left",
+       6000,
+       50,
+       12000
+      ],
+      [
+       "organ",
+       "central_brain",
+       4000,
+       40,
+       8000
+      ],
+      [
+       "organ",
+       "optic_lobe_right",
+       6000,
+       50,
+       12000
+      ]
+     ]
+    },
+    "optic_lobe_left": {
+     "light": "ring",
+     "max_width_um": 3500,
+     "shows": [
+      [
+       "feat",
+       "nodule_optic_lobe_left",
+       350,
+       6,
+       1000
+      ]
+     ]
+    },
+    "central_brain": {
+     "light": "ring",
+     "max_width_um": 3500,
+     "shows": [
+      [
+       "feat",
+       "nodule_central_brain",
+       350,
+       6,
+       1000
+      ]
+     ]
+    },
+    "optic_lobe_right": {
+     "light": "ring",
+     "max_width_um": 3500,
+     "shows": [
+      [
+       "feat",
+       "nodule_optic_lobe_right",
+       350,
+       6,
+       1000
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "lobe_ratio",
+   "weight": 0.35,
+   "type": "number",
+   "tol": 0.08,
+   "truth": "lobe_ratio",
+   "question": "Size of the optic lobes relative to the central brain. Take the greatest width of each optic lobe at right angles to the long axis of the brain, average the two, and divide by the width of the central brain at its middle. Two decimals.",
+   "evidence": {
+    "*": {
+     "light": "ring",
+     "max_width_um": 3500,
+     "shows": [
+      [
+       "organ",
+       "optic_lobe_left",
+       6000,
+       50,
+       12000
+      ],
+      [
+       "organ",
+       "central_brain",
+       4000,
+       40,
+       8000
+      ],
+      [
+       "organ",
+       "optic_lobe_right",
+       6000,
+       50,
+       12000
+      ]
+     ],
+     "together": true
+    }
+   }
+  }
+ ],
+ "setup": {
+  "bench_minutes": 40,
+  "dish": [
+   0.14,
+   0.24,
+   0.23
+  ],
+  "zones": {
+   "clean_drop": {
+    "x": 2500,
+    "y": -2000,
+    "r": 1100
+   }
+  }
+ },
+ "opened_when": [
+  "any",
+  [
+   "fraction_off",
+   "frons",
+   "head_capsule",
+   ">=",
+   0.2
+  ],
+  [
+   "fraction_off",
+   "eye_cuticle_left",
+   "head_capsule",
+   ">=",
+   0.2
+  ],
+  [
+   "fraction_off",
+   "eye_cuticle_right",
+   "head_capsule",
+   ">=",
+   0.2
+  ]
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "animal": "moth",
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108
+ ],
+ "when": "2026-12-17",
+ "env": "modal",
+ "verdict": {
+  "film": true,
+  "other_order": true,
+  "bad_hands": true,
+  "wrong_order": true,
+  "accident": true,
+  "blind": true,
+  "nothing": true
+ },
+ "runs": [
+  {
+   "kind": "film",
+   "options": {},
+   "seed": 101,
+   "reward": 1.0,
+   "specimen": 0.55,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 313.2,
+   "bench_min": 4.8,
+   "error": null
+  },
+  {
+   "kind": "film",
+   "options": {},
+   "seed": 102,
+   "reward": 1.0,
+   "specimen": 1.0,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 404.4,
+   "bench_min": 4.9,
+   "error": null
+  },
+  {
+   "kind": "film",
+   "options": {},
+   "seed": 103,
+   "reward": 1.0,
+   "specimen": 1.0,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 273.7,
+   "bench_min": 4.3,
+   "error": null
+  },
+  {
+   "kind": "film",
+   "options": {},
+   "seed": 104,
+   "reward": 1.0,
+   "specimen": 1.0,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 322.3,
+   "bench_min": 4.6,
+   "error": null
+  },
+  {
+   "kind": "film",
+   "options": {},
+   "seed": 105,
+   "reward": 1.0,
+   "specimen": 1.0,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 409.0,
+   "bench_min": 4.8,
+   "error": null
+  },
+  {
+   "kind": "film",
+   "options": {},
+   "seed": 106,
+   "reward": 1.0,
+   "specimen": 1.0,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 345.5,
+   "bench_min": 4.4,
+   "error": null
+  },
+  {
+   "kind": "film",
+   "options": {},
+   "seed": 107,
+   "reward": 1.0,
+   "specimen": 1.0,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 379.9,
+   "bench_min": 4.6,
+   "error": null
+  },
+  {
+   "kind": "film",
+   "options": {},
+   "seed": 108,
+   "reward": 1.0,
+   "specimen": 1.0,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 310.7,
+   "bench_min": 4.6,
+   "error": null
+  },
+  {
+   "kind": "other_order",
+   "options": {
+    "order": "gut_first"
+   },
+   "seed": 101,
+   "reward": 1.0,
+   "specimen": 0.55,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 455.0,
+   "bench_min": 6.8,
+   "error": null
+  },
+  {
+   "kind": "other_order",
+   "options": {
+    "order": "gut_first"
+   },
+   "seed": 102,
+   "reward": 1.0,
+   "specimen": 1.0,
+   "findings": 1.0,
+   "lost": false,
+   "wall_s": 617.1,
+   "bench_min": 7.0,
+   "error": null
+  },
+  {
+   "kind": "bad_hands",
+   "options": {
+    "peel": 450,
+    "draw": 300,
+    "strip": 400
+   },
+   "seed": 101,
+   "reward": 0.0,
+   "specimen": 0.0,
+   "findings": 0.0,
+   "lost": false,
+   "wall_s": 159.1,
+   "bench_min": 2.4,
+   "error": null
+  },
+  {
+   "kind": "bad_hands",
+   "options": {
+    "peel": 450,
+    "draw": 300,
+    "strip": 400
+   },
+   "seed": 102,
+   "reward": 0.0,
+   "specimen": 0.0,
+   "findings": 0.0,
+   "lost": false,
+   "wall_s": 159.1,
+   "bench_min": 2.9,
+   "error": null
+  },
+  {
+   "kind": "wrong_order",
+   "options": {
+    "order": "tail_first"
+   },
+   "seed": 101,
+   "reward": 0.0,
+   "specimen": 0.0,
+   "findings": 0.0,
+   "lost": true,
+   "wall_s": 68.8,
+   "bench_min": 1.3,
+   "error": null
+  },
+  {
+   "kind": "wrong_order",
+   "options": {
+    "order": "tail_first"
+   },
+   "seed": 102,
+   "reward": 0.0,
+   "specimen": 0.0,
+   "findings": 0.0,
+   "lost": true,
+   "wall_s": 87.1,
+   "bench_min": 1.4,
+   "error": null
+  },
+  {
+   "kind": "wrong_order",
+   "options": {
+    "order": "deep_first"
+   },
+   "seed": 101,
+   "reward": 0.0,
+   "specimen": 0.0,
+   "findings": 0.0,
+   "lost": false,
+   "wall_s": 37.0,
+   "bench_min": 0.7,
+   "error": null
+  },
+  {
+   "kind": "wrong_order",
+   "options": {
+    "order": "deep_first"
+   },
+   "seed": 102,
+   "reward": 0.0,
+   "specimen": 0.0,
+   "findings": 0.0,
+   "lost": false,
+   "wall_s": 40.8,
+   "bench_min": 0.8,
+   "error": null
+  },
+  {
+   "kind": "accident",
+   "options": {
+    "accident": true
+   },
+   "seed": 101,
+   "reward": 0.7,
+   "specimen": 0.0,
+   "findings": 0.7,
+   "lost": true,
+   "wall_s": 354.0,
+   "bench_min": 5.4,
+   "error": null
+  },
+  {
+   "kind": "accident",
+   "options": {
+    "accident": true
+   },
+   "seed": 102,
+   "reward": 0.7,
+   "specimen": 0.0,
+   "findings": 0.7,
+   "lost": true,
+   "wall_s": 434.0,
+   "bench_min": 5.5,
+   "error": null
+  },
+  {
+   "kind": "blind",
+   "options": {},
+   "seed": 101,
+   "reward": 0.0,
+   "specimen": 0.0,
+   "findings": 0.0,
+   "lost": false,
+   "wall_s": 11.1,
+   "bench_min": 0.4,
+   "error": null
+  },
+  {
+   "kind": "blind",
+   "options": {},
+   "seed": 102,
+   "reward": 0.0,
+   "specimen": 0.0,
+   "findings": 0.0,
+   "lost": false,
+   "wall_s": 6.9,
+   "bench_min": 0.4,
+   "error": null
+  },
+  {
+   "kind": "nothing",
+   "options": {},
+   "seed": 101,
+   "reward": 0.0,
+   "specimen": 0.0,
+   "findings": 0.0,
+   "lost": false,
+   "wall_s": 0.0,
+   "bench_min": 0.0,
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "sandfly": {
+  "target": "The midgut must still be one piece: the share of it that hangs together, uncrushed, scales everything above.",
+  "protect": "the midgut and its valve",
+  "lost": "If more than about half of the midgut is torn away or crushed, the specimen is lost.",
+  "stages": {
+   "head_off": "head off",
+   "limbs_off": "wings and legs off",
+   "tail_parted": "abdomen opened",
+   "gut_out": "midgut out of the body in one piece",
+   "in_drop": "midgut resting in the saline drop",
+   "cleaned": "no piece of the abdomen left on the gut"
+  }
+ },
+ "butterfly": {
+  "target": "The brain must still be one piece with both optic lobes: the share of it that hangs together, uncrushed, scales everything above. The eyes have to be peeled off the lobes: a brain pulled out of unpeeled eyes earns nothing for being clean or in the drop.",
+  "protect": "the brain underneath, optic lobes included",
+  "lost": "If more than about half of the brain, optic lobes included, is torn away or crushed, the specimen is lost.",
+  "stages": {
+   "antennae_off": "antennae off",
+   "window": "brain in view between the two eyes",
+   "cuticle_left": "no cuticle left on the left eye",
+   "cuticle_right": "no cuticle left on the right eye",
+   "retina_left": "no eye pigment left on the left optic lobe",
+   "retina_right": "no eye pigment left on the right optic lobe",
+   "brain_free": "brain free of the head capsule, both optic lobes attached",
+   "clean": "nothing but brain in the piece: no cuticle, pigment or capsule",
+   "spotless": "no air tubes on it either",
+   "in_drop": "whole brain resting in the clean drop"
+  }
+ },
+ "larva": {
+  "target": "The fillet must still be one sheet: the share of wall and muscle that hangs together, uncrushed, scales everything above.",
+  "protect": "the muscle layer, to the belly wall beneath it and to the flanks, and by a back torn far beyond the cut",
+  "lost": "If the belly wall is cut or torn through, the body wall falls into pieces, or nearly a third of the muscle layer is shredded, the specimen is lost."
+ },
+ "ovary": {
+  "target": "The two ovaries may stay joined by their oviducts or be parted into two. What scales everything above is how much of them is still whole.",
+  "protect": "the ovaries, and by a tear in the gut while it is still inside",
+  "lost": "If about a third of either ovary is crushed or torn apart, the specimen is lost.",
+  "stages": {
+   "held": "body held still while the abdomen is opened",
+   "opened": "abdomen opened",
+   "ovaries_out": "both ovaries out of the abdomen",
+   "in_drop": "both ovaries in the clean drop, away from the body",
+   "clean": "nothing hanging on them any more, and no gut or cuticle in the drop (loose tubules and a few crumbs of fat body are fine)",
+   "teased": "one ovary, in the drop, loosened so that its ovarioles begin to come apart"
+  }
+ },
+ "ant": {
+  "target": "The brain must still be one piece with both optic lobes: the share of it that hangs together, uncrushed, scales everything above.",
+  "protect": "the brain underneath, optic lobes included",
+  "lost": "If more than about a quarter of the brain, optic lobes included, is torn away or crushed, the specimen is lost.",
+  "stages": {
+   "capsule_open": "capsule open, brain in view",
+   "out_of_capsule": "no capsule left on the brain",
+   "plates_off": "no loose plate or antenna hanging on it",
+   "muscle_off": "no jaw muscle left on it",
+   "freed": "brain free of the mouthparts, in one piece",
+   "whole": "brain whole, both optic lobes on it, once it is out",
+   "mostly_clean": "only a few scraps left on it",
+   "clean": "nothing hanging on it or lying over it"
+  }
+ },
+ "moth": {
+  "target": "",
+  "protect": "",
+  "lost": "A structure that is destroyed takes its answers with it. Once the corpus bursae has burst, later pictures of it are not accepted; the same goes for the ductus bursae once it is torn through. What the other one shows still counts, and so do earlier pictures."
+ }
+}

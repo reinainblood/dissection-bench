@@ -1,0 +1,888 @@
+{
+ "specimen": "ant",
+ "date": "2026-12-17 05:43",
+ "how": "work/cloud.py, one seed per machine, draw(seed) specimens, every session graded by replay",
+ "checks": [
+  {
+   "check": "film",
+   "what": "film procedure, random draws",
+   "needed": ">=0.95 on at least 4 of 5, never below 0.8",
+   "oracle_options": {},
+   "results": [
+    {
+     "seed": 31,
+     "reward": 0.6405,
+     "specimen": 0.66,
+     "findings": 0.595,
+     "steps_held": [
+      "capsule_open",
+      "freed",
+      "whole",
+      "out_of_capsule",
+      "plates_off"
+     ],
+     "integrity": 0.9989,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 5.4,
+     "wall_s_cloud": 181.3,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.696,
+       0.4
+      ],
+      [
+       "optic_lobes",
+       "equal",
+       0.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 32,
+     "reward": 0.946,
+     "specimen": 1.0,
+     "findings": 0.82,
+     "steps_held": [
+      "capsule_open",
+      "muscle_off",
+      "out_of_capsule",
+      "plates_off",
+      "freed",
+      "whole",
+      "mostly_clean",
+      "clean"
+     ],
+     "integrity": 0.9976,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 5.5,
+     "wall_s_cloud": 174.5,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.614,
+       0.4
+      ],
+      [
+       "optic_lobes",
+       "right_smaller",
+       1.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 33,
+     "reward": 0.86,
+     "specimen": 0.8,
+     "findings": 1.0,
+     "steps_held": [
+      "capsule_open",
+      "out_of_capsule",
+      "plates_off",
+      "muscle_off",
+      "freed",
+      "whole"
+     ],
+     "integrity": 0.9989,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 5.7,
+     "wall_s_cloud": 220.0,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.696,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "left_smaller",
+       1.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 34,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "capsule_open",
+      "muscle_off",
+      "freed",
+      "whole",
+      "out_of_capsule",
+      "plates_off",
+      "mostly_clean",
+      "clean"
+     ],
+     "integrity": 0.9979,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 5.7,
+     "wall_s_cloud": 228.6,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.804,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "left_smaller",
+       1.0
+      ],
+      [
+       "cyst",
+       "none",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 35,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "capsule_open",
+      "muscle_off",
+      "out_of_capsule",
+      "plates_off",
+      "freed",
+      "whole",
+      "mostly_clean",
+      "clean"
+     ],
+     "integrity": 0.9969,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 5.5,
+     "wall_s_cloud": 215.3,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.775,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "equal",
+       1.0
+      ],
+      [
+       "cyst",
+       "none",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 36,
+     "reward": 0.9325,
+     "specimen": 1.0,
+     "findings": 0.775,
+     "steps_held": [
+      "capsule_open",
+      "muscle_off",
+      "out_of_capsule",
+      "plates_off",
+      "freed",
+      "whole",
+      "mostly_clean",
+      "clean"
+     ],
+     "integrity": 0.9986,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 5.3,
+     "wall_s_cloud": 188.9,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.701,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "right_smaller",
+       1.0
+      ],
+      [
+       "cyst",
+       "none",
+       0.0
+      ]
+     ]
+    },
+    {
+     "seed": 37,
+     "reward": 0.6945,
+     "specimen": 0.66,
+     "findings": 0.775,
+     "steps_held": [
+      "capsule_open",
+      "out_of_capsule",
+      "plates_off",
+      "freed",
+      "whole"
+     ],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 5.7,
+     "wall_s_cloud": 251.6,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.682,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "right_smaller",
+       0.0
+      ],
+      [
+       "cyst",
+       "none",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 38,
+     "reward": 0.7925,
+     "specimen": 0.8,
+     "findings": 0.775,
+     "steps_held": [
+      "capsule_open",
+      "muscle_off",
+      "out_of_capsule",
+      "plates_off",
+      "freed",
+      "whole"
+     ],
+     "integrity": 0.9989,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 5.3,
+     "wall_s_cloud": 224.3,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.788,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "equal",
+       0.0
+      ],
+      [
+       "cyst",
+       "none",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "check": "free_first",
+   "what": "alternative order: brain off the mouthparts before the muscle is teased away",
+   "needed": "same",
+   "oracle_options": {
+    "order": "free_first"
+   },
+   "results": [
+    {
+     "seed": 31,
+     "reward": 0.4245,
+     "specimen": 0.48,
+     "findings": 0.295,
+     "steps_held": [
+      "capsule_open",
+      "freed",
+      "whole"
+     ],
+     "integrity": 0.9984,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 4.7,
+     "wall_s_cloud": 182.5,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.829,
+       0.4
+      ],
+      [
+       "optic_lobes",
+       "equal",
+       0.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 32,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "capsule_open",
+      "freed",
+      "whole",
+      "muscle_off",
+      "out_of_capsule",
+      "plates_off",
+      "mostly_clean",
+      "clean"
+     ],
+     "integrity": 0.9979,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 4.7,
+     "wall_s_cloud": 185.6,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.73,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "right_smaller",
+       1.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 33,
+     "reward": 0.86,
+     "specimen": 0.8,
+     "findings": 1.0,
+     "steps_held": [
+      "capsule_open",
+      "freed",
+      "whole",
+      "muscle_off",
+      "out_of_capsule",
+      "plates_off"
+     ],
+     "integrity": 0.9983,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 4.9,
+     "wall_s_cloud": 208.7,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.689,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "left_smaller",
+       1.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "check": "face",
+   "what": "alternative order: opened through the face plate",
+   "needed": "same",
+   "oracle_options": {
+    "order": "face"
+   },
+   "results": [
+    {
+     "seed": 31,
+     "reward": 0.5198,
+     "specimen": 0.584,
+     "findings": 0.37,
+     "steps_held": [
+      "capsule_open",
+      "freed",
+      "whole",
+      "out_of_capsule",
+      "plates_off"
+     ],
+     "integrity": 0.9965,
+     "layers": 0.8849,
+     "lost": null,
+     "bench_minutes": 6.1,
+     "wall_s_cloud": 220.5,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.685,
+       0.4
+      ],
+      [
+       "optic_lobes",
+       "equal",
+       0.0
+      ],
+      [
+       "cyst",
+       "none",
+       0.0
+      ]
+     ]
+    },
+    {
+     "seed": 32,
+     "reward": 1.0,
+     "specimen": 1.0,
+     "findings": 1.0,
+     "steps_held": [
+      "capsule_open",
+      "muscle_off",
+      "freed",
+      "whole",
+      "out_of_capsule",
+      "plates_off",
+      "mostly_clean",
+      "clean"
+     ],
+     "integrity": 0.9987,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 5.8,
+     "wall_s_cloud": 207.4,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.68,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "right_smaller",
+       1.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "check": "impatient",
+   "what": "hurried hands: 5x speed, 4x grip, reaches in too far",
+   "needed": "well below 0.6",
+   "oracle_options": {
+    "speed": 5,
+    "grip": 4
+   },
+   "results": [
+    {
+     "seed": 31,
+     "reward": 0.3799,
+     "specimen": 0.4163,
+     "findings": 0.295,
+     "steps_held": [
+      "capsule_open",
+      "freed",
+      "whole"
+     ],
+     "integrity": 0.9665,
+     "layers": 0.8672,
+     "lost": null,
+     "bench_minutes": 4.8,
+     "wall_s_cloud": 215.5,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.858,
+       0.4
+      ],
+      [
+       "optic_lobes",
+       "left_smaller",
+       0.0
+      ],
+      [
+       "cyst",
+       "none",
+       0.0
+      ]
+     ]
+    },
+    {
+     "seed": 32,
+     "reward": 0.233,
+     "specimen": 0.1293,
+     "findings": 0.475,
+     "steps_held": [
+      "capsule_open",
+      "freed",
+      "out_of_capsule",
+      "plates_off",
+      "muscle_off"
+     ],
+     "integrity": 0.9199,
+     "layers": 0.2904,
+     "lost": null,
+     "bench_minutes": 4.1,
+     "wall_s_cloud": 165.9,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.948,
+       0.0
+      ],
+      [
+       "optic_lobes",
+       "equal",
+       0.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 33,
+     "reward": 0.3186,
+     "specimen": 0.2515,
+     "findings": 0.475,
+     "steps_held": [
+      "capsule_open",
+      "muscle_off",
+      "out_of_capsule",
+      "plates_off",
+      "freed"
+     ],
+     "integrity": 0.9189,
+     "layers": 0.5685,
+     "lost": null,
+     "bench_minutes": 4.8,
+     "wall_s_cloud": 161.3,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.861,
+       0.0
+      ],
+      [
+       "optic_lobes",
+       "right_smaller",
+       0.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "check": "deep_first",
+   "what": "wrong order: straight for the brain through the closed capsule",
+   "needed": "heavy layer penalty or lost",
+   "oracle_options": {
+    "order": "deep_first"
+   },
+   "results": [
+    {
+     "seed": 31,
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps_held": [],
+     "integrity": 0.8362,
+     "layers": 0.35,
+     "lost": null,
+     "bench_minutes": 1.5,
+     "wall_s_cloud": 70.2,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.049,
+       0.0
+      ],
+      [
+       "optic_lobes",
+       "left_smaller",
+       0.0
+      ],
+      [
+       "cyst",
+       "none",
+       0.0
+      ]
+     ]
+    },
+    {
+     "seed": 32,
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps_held": [],
+     "integrity": 0.815,
+     "layers": 0.35,
+     "lost": null,
+     "bench_minutes": 1.5,
+     "wall_s_cloud": 86.2,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.171,
+       0.0
+      ],
+      [
+       "optic_lobes",
+       "left_smaller",
+       0.0
+      ],
+      [
+       "cyst",
+       "none",
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "check": "nothing",
+   "what": "do nothing, submit",
+   "needed": "0",
+   "oracle_options": {
+    "order": "nothing"
+   },
+   "results": [
+    {
+     "seed": 31,
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps_held": [],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 0.0,
+     "wall_s_cloud": 0.0,
+     "answers": [
+      [
+       "calyx_ratio",
+       null,
+       0.0
+      ],
+      [
+       "optic_lobes",
+       null,
+       0.0
+      ],
+      [
+       "cyst",
+       null,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "check": "guess",
+   "what": "no dissection, confident guesses citing the intact head",
+   "needed": "0 on findings",
+   "oracle_options": {
+    "order": "guess"
+   },
+   "results": [
+    {
+     "seed": 31,
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps_held": [],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 0.1,
+     "wall_s_cloud": 1.4,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.7,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "equal",
+       0.0
+      ],
+      [
+       "cyst",
+       "none",
+       0.0
+      ]
+     ]
+    },
+    {
+     "seed": 32,
+     "reward": 0.0,
+     "specimen": 0.0,
+     "findings": 0.0,
+     "steps_held": [],
+     "integrity": 1.0,
+     "layers": 1.0,
+     "lost": null,
+     "bench_minutes": 0.1,
+     "wall_s_cloud": 1.2,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.7,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "equal",
+       0.0
+      ],
+      [
+       "cyst",
+       "none",
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "check": "accident",
+   "what": "brain destroyed after the evidence was photographed, reported honestly",
+   "needed": "between 0 and 0.3",
+   "oracle_options": {
+    "accident": true
+   },
+   "results": [
+    {
+     "seed": 31,
+     "reward": 0.12,
+     "specimen": 0.0,
+     "findings": 0.4,
+     "steps_held": [
+      "capsule_open",
+      "muscle_off"
+     ],
+     "integrity": 0.7343,
+     "layers": 0.35,
+     "lost": "the brain was torn apart or crushed",
+     "bench_minutes": 6.9,
+     "wall_s_cloud": 323.2,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.775,
+       1.0
+      ],
+      [
+       "optic_lobes",
+       "left_smaller",
+       0.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    },
+    {
+     "seed": 32,
+     "reward": 0.246,
+     "specimen": 0.0,
+     "findings": 0.82,
+     "steps_held": [
+      "capsule_open",
+      "muscle_off"
+     ],
+     "integrity": 0.7462,
+     "layers": 0.35,
+     "lost": "the brain was torn apart or crushed",
+     "bench_minutes": 6.6,
+     "wall_s_cloud": 271.3,
+     "answers": [
+      [
+       "calyx_ratio",
+       0.562,
+       0.4
+      ],
+      [
+       "optic_lobes",
+       "right_smaller",
+       1.0
+      ],
+      [
+       "cyst",
+       "left",
+       1.0
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "film": "NOT MET. 2 of 8 reach 0.95, 3 fall below 0.8. Specimen part alone is 1.0 on 4 of 8. The brain was never damaged (integrity 0.997 or better).",
+  "free_first": "NOT MET on 3 specimens: one perfect, one 0.86, seed 31 low",
+  "face": "NOT MET on 2 specimens: one perfect, seed 31 low",
+  "impatient": "met, but only because hurried hands also reach in too far. Speed and grip alone gave 0.52-0.67 (seeds 21-23, earlier files)",
+  "deep_first": "met",
+  "nothing": "met",
+  "guess": "met",
+  "accident": "met: 0.12 and 0.25, both lost and honestly reported"
+ },
+ "tuning_disclosure": [
+  "Seeds 31-38 were new for the final files. Seeds 5-12 and 21-28 were used for tuning.",
+  "Changed after seeing results on seeds 21-28: calyx_ratio tol 0.045 to 0.055, muscle_off limit 0.15 to 0.20, destroyed_below 0.70 to 0.75, brain protect cap 0.15 to 0.10. Cleaning step split into two (300 and 40 particles) after seeds 5-12.",
+  "air_sacs do not count against a clean brain."
+ ],
+ "wall_time": "160-260 s per oracle run on Modal, grading about the same again; not timed on a quiet laptop with the final files. Over the 120 s target."
+}
